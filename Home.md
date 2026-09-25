@@ -1,1 +1,113 @@
-Welcome to the Thingport wiki!
+<!-- Generated from README.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/thingport-lockup-stacked-color.svg" alt="Thingport" width="250">
+
+<h3>Your personal 3D model library.</h3>
+
+<p>
+Collect, organize, preview, and manage your 3D printing models<br>
+from the places where you discover them.
+</p>
+
+<p>
+  <a href="https://tautvydasderzinskas.github.io/Thingport/"><b>Website</b></a> ·
+  <a href="https://tautvydasderzinskas.github.io/Thingport/docs/">Docs</a> ·
+  <a href="https://tautvydasderzinskas.github.io/Thingport/features/">Features</a> ·
+  <a href="https://tautvydasderzinskas.github.io/Thingport/blog/">Blog</a>
+</p>
+
+<p>
+  <a href="https://tautvydasderzinskas.github.io/Thingport/"><img src="https://img.shields.io/badge/website-thingport-00b800?logo=googlechrome&logoColor=white" alt="Website"></a>
+  <img src="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/web-pages.yml/badge.svg" alt="Website build">
+  <img src="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/frontend-image.yml/badge.svg" alt="Frontend">
+  <img src="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/backend-image.yml/badge.svg" alt="Backend">
+  <img src="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/bridge-release.yml/badge.svg" alt="Slicer Bridge">
+  <img src="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/extension-release.yml/badge.svg" alt="Thingport Grab">
+</p>
+
+</div>
+
+## About
+
+If you do 3D printing, you probably discover models across **MakerWorld, Printables, Thingiverse, and other 3D model platforms**.
+
+Over time, those bookmarks, downloads, ZIP files, and random folders become a mess.
+
+**Thingport is your personal, self-hosted 3D model library.**
+
+Bring your models together in one place, keep them organized, and preview them directly in your browser.
+
+Instead of having your collection scattered across different websites and your filesystem, Thingport gives you a single place to manage the models you actually want to keep.
+
+## Features
+
+- 🗂️ **Personal model library** — keep your 3D models in one organized place
+- 🌐 **Import from model websites** — bring models into your library from supported platforms
+- 🔎 **Search & organize** — find models in your collection quickly
+- 🧊 **3D previews** — inspect models directly in the browser
+- 📦 **Archive your models** — keep local copies of the models you want to preserve
+- 🖼️ **Model metadata & previews** — keep useful information together with the files
+- 🔗 **Source links** — retain the original model source
+- 🐳 **Self-hosted** — run your own instance and keep your collection under your control
+- 🌍 **Multi-language ready** — internationalization support built into the frontend
+- ⚡ **Modern web interface** — React + Three.js powered UI
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/01_dashboard.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/01_dashboard.png" width="100%" alt="Dashboard"></a><br><sub><b>Dashboard</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/02_models.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/02_models.png" width="100%" alt="Models"></a><br><sub><b>Models</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/03_model_details.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/03_model_details.png" width="100%" alt="Model details"></a><br><sub><b>Model Details</b></sub></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/04_model_details_3d_preview.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/04_model_details_3d_preview.png" width="100%" alt="3D preview"></a><br><sub><b>3D Preview</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/05_collections.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/05_collections.png" width="100%" alt="Collections"></a><br><sub><b>Collections</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/06_tags.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/06_tags.png" width="100%" alt="Tags"></a><br><sub><b>Tags</b></sub></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/07_downloads.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/07_downloads.png" width="100%" alt="Downloads"></a><br><sub><b>Downloads</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/08_my_models.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/08_my_models.png" width="100%" alt="My models"></a><br><sub><b>My Models</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/09_dark_theme.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/09_dark_theme.png" width="100%" alt="Dark theme"></a><br><sub><b>Dark Theme</b></sub></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/10_extension_printables.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/10_extension_printables.png" width="100%" alt="Thingport Grab on Printables"></a><br><sub><b>Thingport Grab — Printables</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/11_extension_thingyverse.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/11_extension_thingyverse.png" width="100%" alt="Thingport Grab on Thingiverse"></a><br><sub><b>Thingport Grab — Thingiverse</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/12_extension_makerworld.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/12_extension_makerworld.png" width="100%" alt="Thingport Grab on MakerWorld"></a><br><sub><b>Thingport Grab — MakerWorld</b></sub></td>
+  </tr>
+</table>
+
+## Companion Apps
+
+Thingport ships two small companion tools, each downloadable from the in-app Download page or GitHub Releases:
+
+- **[Thingport Bridge](Thingport-Bridge)** — a lightweight desktop helper that makes "Open in {Slicer}" work for slicers (Bambu Studio, PrusaSlicer, Cura) whose own URL-protocol handlers won't accept a link from a self-hosted domain.
+- **[Thingport Grab](Thingport-Grab-browser-extension)** — a Chrome extension that imports MakerWorld, Thingiverse, and Printables models straight from their own pages, without leaving the site (see the screenshots above).
+
+## Provider Setup
+
+Printables imports work with no setup. MakerWorld and Thingiverse each need a credential from your own account first -- see **[docs/PROVIDER_SETUP.md](Provider-setup)** for how to create a Thingiverse Access Token and how to grab a MakerWorld session cookie.
+
+## Installation
+
+See **[Installation](Installation)** for Docker Compose, and the sidebar for Unraid, TrueNAS SCALE and CasaOS.
+
+## Contributing
+
+Bug reports and pull requests are welcome. See [CONTRIBUTING.md](Contributing-to-Thingport) for the branch,
+commit and pull request workflow, and [docs/DEVELOPMENT.md](Development-setup) for how to run
+Thingport locally with hot reload.
+
+## Support
+
+If Thingport is useful to you, consider supporting its development:
+
+- [GitHub Sponsors](https://github.com/sponsors/TautvydasDerzinskas)
+- [Buy Me a Coffee](https://buymeacoffee.com/TautvydasDerzinskas)
+
+## License
+
+Thingport is licensed under the [MIT License](https://github.com/TautvydasDerzinskas/Thingport/blob/main/LICENSE).
+
