@@ -20,6 +20,7 @@
 
 - [Contributing](Contributing-to-Thingport)
 - [Development](Development-setup)
+- [Thingport Grab development](Developing-Thingport-Grab)
 
 **Links**
 
