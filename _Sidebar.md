@@ -14,6 +14,7 @@
 **Companion apps**
 
 - [Thingport Grab](Thingport-Grab-browser-extension)
+- [Thingport Grab privacy](Thingport-Grab-privacy-policy)
 - [Thingport Bridge](Thingport-Bridge)
 
 **Contributing**
