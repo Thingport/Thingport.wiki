@@ -24,6 +24,6 @@
 
 **Links**
 
-- [Website](https://tautvydasderzinskas.github.io/Thingport/)
+- [Website](https://thingport.net/)
 - [Releases](https://github.com/TautvydasDerzinskas/Thingport/releases)
 - [Issues](https://github.com/TautvydasDerzinskas/Thingport/issues)

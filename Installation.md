@@ -3,7 +3,7 @@
 ## Installation
 
 > Step-by-step guides for Docker Compose, Unraid, TrueNAS SCALE and CasaOS are also on the
-> **[Thingport website](https://tautvydasderzinskas.github.io/Thingport/docs/)**.
+> **[Thingport website](https://thingport.net/docs/)**.
 
 ### Docker Compose
 
