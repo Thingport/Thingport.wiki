@@ -49,7 +49,7 @@ Instead of having your collection scattered across different websites and your f
 - 🗂️ **Organize and search** — nested categories, collections, tags, favourites and browsing history, with full-text search across names, tags, notes and authors.
 - 👤 **Author pages** — every model you've saved from an author, with a preview card when you hover their name.
 - 🖨️ **Open in your slicer** — Bambu Studio, OrcaSlicer, PrusaSlicer, Cura, Creality Print, Anycubic Slicer Next, Elegoo Slicer and Snapmaker Orca, choosing the file when a model has several.
-- 💡 **Sanitized MakerWorld 3MFs** — slicers that mis-read Bambu Studio projects get an "Open sanitized" option that keeps painted colours, plates and the designer's print settings.
+- 💡 **Normalized MakerWorld 3MFs** — slicers that mis-read Bambu Studio projects get an "Open normalized" option that keeps painted colours, plates and the designer's print settings.
 - 📎 **Everything to print it** — keep instructions, notes and a sliced, ready-to-print file next to the model.
 - 💾 **Plain files on your disk** — choose the folder layout, mount folders you already have, and back up with any tool.
 - 👥 **Multi-user** — a separate library per person, open or invite-only registration, optional email verification and captcha, and admin logs.
@@ -86,7 +86,7 @@ Instead of having your collection scattered across different websites and your f
 Thingport ships two small companion tools, each downloadable from the in-app Download page or GitHub Releases:
 
 - **[Thingport Bridge](Thingport-Bridge)** — a lightweight desktop helper that makes "Open in {Slicer}" work for slicers (Bambu Studio, PrusaSlicer, Cura, Anycubic Slicer Next) whose own URL-protocol handlers won't accept a link from a self-hosted domain.
-- **[Thingport Grab](Thingport-Grab-browser-extension)** — a browser extension for Chrome, Edge and Firefox that imports MakerWorld, Thingiverse, and Printables models straight from their own pages, without leaving the site (see the screenshots above). Get it from [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/thingport-grab/) or [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kahfidpmojfocohinlmglnfoaimocbol).
+- **[Thingport Grab](Thingport-Grab-browser-extension)** — a browser extension for Chrome, Edge and Firefox that imports MakerWorld, Thingiverse, and Printables models straight from their own pages, without leaving the site (see the screenshots above). Even without a Thingport instance, it adds a "Download normalized" button to MakerWorld model pages that converts Bambu Studio projects into 3MFs other slicers open with their colours and settings. Get it from [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/thingport-grab/) or [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kahfidpmojfocohinlmglnfoaimocbol).
 
 ## Provider Setup
 
