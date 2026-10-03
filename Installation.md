@@ -78,6 +78,9 @@ services:
         condition: service_started
     volumes:
       - thingport_storage:/app/storage
+      # Optional consume folder: files and folders dropped in it are imported automatically
+      # (Administration -> Settings -> Consume Folder). Uncomment and point it at a host folder.
+      # - /path/to/consume:/app/consume
     networks:
       - app-net
 
@@ -166,3 +169,22 @@ docker compose up -d
 This builds the images locally rather than pulling from GHCR.
 
 </details>
+
+### Consume folder
+
+To have Thingport import whatever you drop into a folder, uncomment the consume volume in `docker-compose.yml`
+and point it at a folder on the host, then run `docker compose up -d` again:
+
+```yaml
+volumes:
+  - thingport_storage:/app/storage
+  - /path/to/consume:/app/consume
+```
+
+Files and folder structures dropped there are picked up within a few seconds of the copy finishing, turned into
+models, and moved into Thingport's storage, so the folder empties itself. Folders become folders in Thingport and
+ZIPs are unpacked as if they were folders. In **Administration → Settings → Consume Folder**, choose whose library the
+models go to and whether each model file becomes its own model (the default) or each folder of model files becomes one
+model. Anything that can't be imported is moved to a `Not imported` folder inside the consume folder. Files are moved
+out as the backend's user, so `PUID`/`PGID` need write access to the folder. The
+[consume folder guide](Import-a-library-with-the-consume-folder) walks through importing a whole library this way.

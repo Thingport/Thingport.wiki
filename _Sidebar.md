@@ -5,6 +5,13 @@
 - [Installation](Installation)
 - [Provider setup](Provider-setup)
 
+**Add your library**
+
+- [Bring your library](Bring-your-existing-model-library)
+- [Upload files and ZIPs](Upload-files-and-ZIPs)
+- [Upload a folder](Upload-a-folder)
+- [Consume folder](Import-a-library-with-the-consume-folder)
+
 **Platform guides**
 
 - [Unraid](Install-on-Unraid)
