@@ -40,25 +40,6 @@ Bring your models together in one place, keep them organized, and preview them d
 
 Instead of having your collection scattered across different websites and your filesystem, Thingport gives you a single place to manage the models you actually want to keep.
 
-## Features
-
-- 🌐 **Import from MakerWorld, Printables and Thingiverse** — paste a link, or use the Thingport Grab browser extension. Whole collections, likes and MakerWorld print profiles come across with their title, description, tags, photos and author. Big imports run in the background and notify you when they finish, and a model you already have is never imported twice.
-- 📂 **Bring your existing library** — upload STL, 3MF, STEP, OBJ and LightBurn files, whole folder trees or ZIPs from the browser, and your folders come across as folders. Choose whether each file is a model, or each folder is one model with its images as photos and its manuals and notes attached. See [how to bring in your library](Bring-your-existing-model-library).
-- 📥 **Consume folder** — for big libraries and NAS shares: mount a folder, copy your files, folder trees and ZIPs into it, and Thingport imports everything and empties it, with a notification once it's done. Anything it can't import is set aside, never lost.
-- 🧊 **3D previews** — STL, 3MF, OBJ and STEP in the browser, with a thumbnail for every plate of a multi-plate 3MF. Very complex models can be simplified for the preview only.
-- 🗂️ **Organize and search** — nested categories, collections, tags, favourites and browsing history, with full-text search across names, tags, notes and authors. Pin the collections and tags you use most to the sidebar.
-- 📊 **Dashboard** — library stats, recently added models, your most viewed and most used models, and top authors.
-- 📈 **Profile and activity** — a year-long activity heatmap and a month-by-month timeline of the models you imported, uploaded, downloaded, opened in a slicer or deleted, plus a read-only [API token](Connect-other-apps-with-an-API-token) for connecting other apps to your library.
-- 👤 **Author pages** — every model you've saved from an author, with a preview card when you hover their name.
-- 🖨️ **Open in your slicer** — Bambu Studio, OrcaSlicer, PrusaSlicer, Cura, Creality Print, Anycubic Slicer Next, Elegoo Slicer and Snapmaker Orca, choosing the file when a model has several.
-- 💡 **Normalized MakerWorld 3MFs** — slicers that mis-read Bambu Studio projects get an "Open normalized" option that keeps painted colours, plates and the designer's print settings.
-- 📎 **Everything to print it** — keep instructions, notes and a sliced, ready-to-print file next to the model.
-- 📦 **Download as ZIP** — a model's files, or a whole category, tag or collection in one archive.
-- 💾 **Plain files on your disk** — choose the folder layout (existing files are reorganized when you change it) and back up with any tool.
-- 👥 **Multi-user** — a separate library per person, open or invite-only registration, optional email verification and captcha, admin logs, and an update check that tells you when new Thingport images are out.
-- 🌍 **Light and dark themes**, in English and Lithuanian.
-- 🐳 **Self-hosted** — runs anywhere Docker does, from a NAS to a spare PC.
-
 ## Screenshots
 
 <table>
@@ -89,6 +70,29 @@ Instead of having your collection scattered across different websites and your f
   </tr>
 </table>
 
+## Installation
+
+See **[Installation](Installation)** for Docker Compose, and the sidebar for Unraid, TrueNAS SCALE and CasaOS.
+
+## Features
+
+- 🌐 **Import from MakerWorld, Printables and Thingiverse** — paste a link, or use the Thingport Grab browser extension. Whole collections, likes and MakerWorld print profiles come across with their title, description, tags, photos and author. Big imports run in the background and notify you when they finish, and a model you already have is never imported twice.
+- 📂 **Bring your existing library** — upload STL, 3MF, STEP, OBJ and LightBurn files, whole folder trees or ZIPs from the browser, and your folders come across as folders. Choose whether each file is a model, or each folder is one model with its images as photos and its manuals and notes attached. See [how to bring in your library](Bring-your-existing-model-library).
+- 📥 **Consume folder** — for big libraries and NAS shares: mount a folder, copy your files, folder trees and ZIPs into it, and Thingport imports everything and empties it, with a notification once it's done. Anything it can't import is set aside, never lost.
+- 🧊 **3D previews** — STL, 3MF, OBJ and STEP in the browser, with a thumbnail for every plate of a multi-plate 3MF. Very complex models can be simplified for the preview only.
+- 🗂️ **Organize and search** — nested categories, collections, tags, favourites and browsing history, with full-text search across names, tags, notes and authors. Pin the collections and tags you use most to the sidebar.
+- 📊 **Dashboard** — library stats, recently added models, your most viewed and most used models, and top authors.
+- 📈 **Profile and activity** — a year-long activity heatmap and a month-by-month timeline of the models you imported, uploaded, downloaded, opened in a slicer or deleted, plus a read-only [API token](Connect-other-apps-with-an-API-token) for connecting other apps to your library.
+- 👤 **Author pages** — every model you've saved from an author, with a preview card when you hover their name.
+- 🖨️ **Open in your slicer** — Bambu Studio, OrcaSlicer, PrusaSlicer, Cura, Creality Print, Anycubic Slicer Next, Elegoo Slicer and Snapmaker Orca, choosing the file when a model has several.
+- 💡 **Normalized MakerWorld 3MFs** — slicers that mis-read Bambu Studio projects get an "Open normalized" option that keeps painted colours, plates and the designer's print settings.
+- 📎 **Everything to print it** — keep instructions, notes and a sliced, ready-to-print file next to the model.
+- 📦 **Download as ZIP** — a model's files, or a whole category, tag or collection in one archive.
+- 💾 **Plain files on your disk** — choose the folder layout (existing files are reorganized when you change it) and back up with any tool.
+- 👥 **Multi-user** — a separate library per person, open or invite-only registration, optional email verification and captcha, admin logs, and an update check that tells you when new Thingport images are out.
+- 🌍 **Light and dark themes**, in English and Lithuanian.
+- 🐳 **Self-hosted** — runs anywhere Docker does, from a NAS to a spare PC.
+
 ## Companion Apps
 
 Thingport ships two small companion tools, each downloadable from the in-app Download page or GitHub Releases:
@@ -111,10 +115,6 @@ Already have folders of STLs, 3MF projects and ZIPs? You don't have to add them 
 - **[Consume folder](Import-a-library-with-the-consume-folder)** — copy a large library into a folder on the server and Thingport imports it on its own.
 
 [Which one should I use?](Bring-your-existing-model-library)
-
-## Installation
-
-See **[Installation](Installation)** for Docker Compose, and the sidebar for Unraid, TrueNAS SCALE and CasaOS.
 
 ## Contributing
 
