@@ -23,6 +23,10 @@
 - [Thingport Grab](Thingport-Grab-browser-extension)
 - [Thingport Bridge](Thingport-Bridge)
 
+**Integrations**
+
+- [API token](Connect-other-apps-with-an-API-token)
+
 **Contributing**
 
 - [Contributing](Contributing-to-Thingport)
