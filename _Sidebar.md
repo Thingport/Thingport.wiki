@@ -11,6 +11,7 @@
 - [Upload files and ZIPs](Upload-files-and-ZIPs)
 - [Upload a folder](Upload-a-folder)
 - [Consume folder](Import-a-library-with-the-consume-folder)
+- [Synced collections](Synced-collections)
 
 **Platform guides**
 
