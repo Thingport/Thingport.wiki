@@ -24,13 +24,36 @@ Thingport imports that model into the matching Thingport collection on its own, 
 
 ## Before you start
 
-- Install [Thingport Grab](Thingport-Grab-browser-extension), the browser extension, and connect it to your Thingport. Only
-  Grab can turn sync on, because it has just seen which models the collection holds.
+- Sync can be turned on from Thingport itself, or with [Thingport Grab](Thingport-Grab-browser-extension), the browser
+  extension, on the provider collection's page.
 - Connect the provider under **Configuration → Providers** where it needs it (see
   [provider setup](Provider-setup)). Printables needs nothing. MakerWorld needs your session cookie to import
   models, and to read a private collection. Thingiverse needs an access token.
 
-## Turn sync on
+## Turn sync on in Thingport
+
+1. Open the Thingport collection that should follow one on a provider, or create it first.
+2. Choose **⋮ → Sync configuration**. A collection that isn't synced yet opens on **Browse**.
+3. Pick the provider. Your own collections there are listed: on MakerWorld through your cookie, private ones
+   included; on Printables and Thingiverse, the public ones of the username you give the first time. Or paste any
+   collection's link, yours or someone else's.
+4. Pick a collection and click **Sync with "…"**. **Settings** sets how often it's checked, and for MakerWorld which
+   print profiles each new model brings, before you do.
+
+What happens to the models already in the provider's collection depends on the provider. On Printables and Thingiverse
+they're imported now, one at a time. MakerWorld rate-limits bulk imports quickly, so there only models added from now
+on come in; ones already in your library are added to the collection either way. A provider collection syncs with one
+Thingport collection at most, so one that's taken shows which collection follows it.
+
+### Private Printables collections and your Printables likes
+
+Printables shows these to you alone, so Thingport can't read them on its own. With Thingport Grab installed in a browser
+where you're signed in to Printables, Grab reads them while you're on Printables, at most once an hour, and sends them to
+your Thingport. They then show up in **Browse** too, your likes as **Liked models**, and sync like any other collection,
+except that new models come in after your next visit to Printables rather than on a schedule. Sync one before Grab has
+read it, and its models come in on that next visit.
+
+## Turn sync on with Thingport Grab
 
 1. Open the collection's page on MakerWorld, Printables or Thingiverse. A Thingiverse user's **Likes** page works too.
 2. Click the Thingport Grab button in the bottom-right corner. The panel lists the models in the collection.
@@ -44,6 +67,8 @@ out: sync only picks up models added **after** you turn it on.
 
 Already imported the collection before? Open its page again, open the panel and tick the box. The panel says
 everything is already in your library, and **Save** turns sync on.
+
+Thingport sends a notification once sync is on, naming the collection it follows and its settings.
 
 ## Find it in Thingport
 
@@ -59,12 +84,13 @@ linked:
 - **Overview** shows the chain from the provider's collection to yours, when it was last checked and when the next
   check is due, and a link to the collection on the provider's site. **Sync now** checks it right away. **Stop
   syncing** unlinks it.
-- **Settings** sets how often it's checked: every hour, 6 hours or 24 hours. For MakerWorld it also sets which print
-  profiles each new model brings: the default one, the designer's, or all of them, community ones included.
+- **Settings** sets how often it's checked: every hour, 6 hours or 24 hours (the default). For MakerWorld it also sets
+  which print profiles each new model brings: the default one, the designer's (the default), or all of them, community
+  ones included.
 
 ## How it works
 
-- **On a schedule.** Each synced collection is checked on its own interval, every hour unless you change it. A check
+- **On a schedule.** Each synced collection is checked on its own interval, once a day unless you change it. A check
   compares the provider's collection with the models Thingport has already seen there.
 - **New models only.** A model that's already in your library is just added to the collection. The rest are queued and
   imported one at a time, a minute apart, so the provider isn't flooded with requests. You get a notification when
@@ -85,7 +111,7 @@ linked:
 ## Turn sync off
 
 Either untick the box in Thingport Grab on the collection's page and save, or use **Stop syncing** in the collection's
-sync configuration. The collection and its models stay in Thingport. You can turn sync on again from Grab at any time.
+sync configuration. The collection and its models stay in Thingport. You can turn sync on again at any time, in Thingport or from Grab.
 
 ## For admins
 
