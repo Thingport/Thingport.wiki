@@ -44,6 +44,10 @@ Once all 4 containers show healthy/running, open `http://<your-casaos-ip>:<WEB_P
 add a dashboard tile for it automatically; if not, add one manually from the app's
 settings. The first account you register becomes the admin account.
 
+Then open **Administration → Overview → System Health** and click **Run full test**. Everything marked Required or
+Recommended should be green; anything that isn't means part of Thingport won't work until it's fixed. See
+[System Health](System-Health).
+
 ## Notes
 
 - **Do not rename the `backend` service/container.** The frontend's nginx config resolves

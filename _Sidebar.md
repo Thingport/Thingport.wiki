@@ -13,6 +13,29 @@
 - [Consume folder](Import-a-library-with-the-consume-folder)
 - [Synced collections](Synced-collections)
 
+**Features**
+
+- [Importing](Import-from-MakerWorld,-Printables-and-Thingiverse)
+- [3D previews](3D-previews)
+- [Organize and search](Organize-and-search)
+- [Dashboard](Dashboard)
+- [Profile and activity](Profile-and-activity)
+- [Author pages](Author-pages)
+- [Open in your slicer](Open-in-your-slicer)
+- [Normalized 3MFs](Normalized-MakerWorld-3MFs)
+- [Supporting files](Everything-to-print-it)
+- [Download as ZIP](Download-as-ZIP)
+- [Storage](Plain-files-on-your-disk)
+- [Multi-user](Multi-user)
+- [Administration](Administration)
+- [Themes and languages](Themes-and-languages)
+
+**Administration**
+
+- [System Health](System-Health)
+- [AI features](AI-categorization-and-descriptions)
+- [Single sign-on](Single-sign-on-(OIDC))
+
 **Platform guides**
 
 - [Unraid](Install-on-Unraid)

@@ -2,7 +2,10 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/thingport-lockup-stacked-color.svg" alt="Thingport" width="250">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="frontend/src/assets/logos/thingport-lockup-compact-on-dark.svg">
+  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/thingport-lockup-compact-color.svg" alt="Thingport" width="320">
+</picture>
 
 <h3>Your personal 3D model library.</h3>
 
@@ -64,6 +67,16 @@ Instead of having your collection scattered across different websites and your f
     <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/11_configuration_providers.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/11_configuration_providers.png" width="100%" alt="Configuration, Providers section"></a><br><sub><b>Configuration — Providers</b></sub></td>
   </tr>
   <tr>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/22_ai_suggestions.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/22_ai_suggestions.png" width="100%" alt="AI category suggestions to accept or reject"></a><br><sub><b>AI Categorization</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/23_ai_description_compare.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/23_ai_description_compare.png" width="100%" alt="An AI-improved description next to the original"></a><br><sub><b>Improved Descriptions</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/25_sign_in_sso.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/25_sign_in_sso.png" width="100%" alt="Sign-in page with a single sign-on button"></a><br><sub><b>Single Sign-On</b></sub></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/13_admin_overview.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/13_admin_overview.png" width="100%" alt="Administration overview with System Health"></a><br><sub><b>Administration</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/14_admin_providers.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/14_admin_providers.png" width="100%" alt="Administration, Providers page with on/off switches"></a><br><sub><b>Administration — Providers</b></sub></td>
+    <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/17_admin_ai.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/17_admin_ai.png" width="100%" alt="Administration, AI page with models and features"></a><br><sub><b>Administration — AI</b></sub></td>
+  </tr>
+  <tr>
     <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/collection-printables.jpg" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/collection-printables.jpg" width="100%" alt="Thingport Grab importing a Printables collection"></a><br><sub><b>Thingport Grab — Collections</b></sub></td>
     <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/panel-printables.jpg" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/panel-printables.jpg" width="100%" alt="Thingport Grab on Printables"></a><br><sub><b>Thingport Grab — Printables</b></sub></td>
     <td width="33%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/panel-thingiverse.jpg" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/panel-thingiverse.jpg" width="100%" alt="Thingport Grab on Thingiverse"></a><br><sub><b>Thingport Grab — Thingiverse</b></sub></td>
@@ -81,34 +94,28 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 
 ## Features
 
-- 🌐 **Import from MakerWorld, Printables and Thingiverse** — paste a link, or use the Thingport Grab browser extension. Whole collections, likes and MakerWorld print profiles come across with their title, description, tags, photos and author. Big imports run in the background and notify you when they finish, and a model you already have is never imported twice. [Synced collections](Synced-collections) pick up models added to a provider collection later, as often as every hour.
-- 📂 **Bring your existing library** — upload STL, 3MF, STEP, OBJ and LightBurn files, whole folder trees or ZIPs from the browser, and your folders come across as folders. Choose whether each file is a model, or each folder is one model with its images as photos and its manuals and notes attached. See [how to bring in your library](Bring-your-existing-model-library).
-- 📥 **Consume folder** — for big libraries and NAS shares: mount a folder, copy your files, folder trees and ZIPs into it, and Thingport imports everything and empties it, with a notification once it's done. Anything it can't import is set aside, never lost.
-- 🧊 **3D previews** — STL, 3MF, OBJ and STEP in the browser, with a thumbnail for every plate of a multi-plate 3MF. Very complex models can be simplified for the preview only.
-- 🗂️ **Organize and search** — nested categories, collections, tags, favourites and browsing history, with full-text search across names, tags, notes and authors. Pin the collections and tags you use most to the sidebar.
-- 📊 **Dashboard** — library stats, recently added models, your most viewed and most used models, and top authors.
-- 📈 **Profile and activity** — a year-long activity heatmap and a month-by-month timeline of the models you imported, uploaded, downloaded, opened in a slicer or deleted, plus a read-only [API token](Connect-other-apps-with-an-API-token) for connecting other apps to your library.
-- 👤 **Author pages** — every model you've saved from an author, with a preview card when you hover their name.
-- 🖨️ **Open in your slicer** — Bambu Studio, OrcaSlicer, PrusaSlicer, Cura, Creality Print, Anycubic Slicer Next, Elegoo Slicer and Snapmaker Orca, choosing the file when a model has several.
-- 💡 **Normalized MakerWorld 3MFs** — slicers that mis-read Bambu Studio projects get an "Open normalized" option that keeps painted colours, plates and the designer's print settings.
-- 📎 **Everything to print it** — keep instructions, notes and a sliced, ready-to-print file next to the model.
-- 📦 **Download as ZIP** — a model's files, or a whole category, tag or collection in one archive.
-- 💾 **Plain files on your disk** — choose the folder layout (existing files are reorganized when you change it) and back up with any tool.
-- 👥 **Multi-user** — a separate library per person, open or invite-only registration, optional email verification and captcha, admin logs, and an update check that tells you when new Thingport images are out.
-- 🌍 **Light and dark themes**, in English and Lithuanian.
-- 🐳 **Self-hosted** — runs anywhere Docker does, from a NAS to a spare PC.
-
-## Synced Collections
-
-Link a MakerWorld, Printables or Thingiverse collection to Thingport once, from the collection in Thingport or with one
-tick in Thingport Grab, and every model added to it later is imported into your library on its own. Thingport checks it
-once a day, or every 6 hours or every hour, imports new models one at a time and sends a notification saying what came
-in. Sync only ever adds: nothing is deleted on either side. See the **[synced collections guide](Synced-collections)**.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/collection-sync-dark.gif">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/collection-sync-light.gif" width="600" alt="Models flowing from a MakerWorld, Printables or Thingiverse collection, through Thingport, into a synced collection">
-</picture>
+- **[Import from MakerWorld, Printables and Thingiverse](Import-from-MakerWorld,-Printables-and-Thingiverse)**
+- **[Synced collections](Synced-collections)**
+- **[Bring your existing library](Bring-your-existing-model-library)**
+- **[Consume folder](Import-a-library-with-the-consume-folder)**
+- **[3D previews](3D-previews)**
+- **[AI categorization and descriptions](AI-categorization-and-descriptions)**
+- **[Organize and search](Organize-and-search)**
+- **[Dashboard](Dashboard)**
+- **[Profile and activity](Profile-and-activity)**
+- **[Author pages](Author-pages)**
+- **[Open in your slicer](Open-in-your-slicer)**
+- **[Normalized MakerWorld 3MFs](Normalized-MakerWorld-3MFs)**
+- **[Everything to print it](Everything-to-print-it)**
+- **[Download as ZIP](Download-as-ZIP)**
+- **[Plain files on your disk](Plain-files-on-your-disk)**
+- **[Multi-user](Multi-user)**
+- **[Single sign-on](Single-sign-on-(OIDC))**
+- **[Administration](Administration)**
+- **[System Health](System-Health)**
+- **[API token](Connect-other-apps-with-an-API-token)**
+- **[Light and dark themes, in English and Lithuanian](Themes-and-languages)**
+- **[Self-hosted](#installation)**
 
 ## Companion Apps
 
@@ -119,19 +126,7 @@ Thingport ships two small companion tools, each downloadable from the in-app Dow
 
 ## Provider Setup
 
-Printables imports work with no setup. MakerWorld and Thingiverse each need a credential from your own account first. Connect them under **Configuration → Providers** (from the user menu): right-click a provider to connect or disconnect it. See **[docs/PROVIDER_SETUP.md](Provider-setup)** for how to create a Thingiverse Access Token and how to grab a MakerWorld session cookie.
-
-<a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/assets/screenshots/11_configuration_providers.png" target="_blank"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/11_configuration_providers.png" width="600" alt="Configuration, Providers section with MakerWorld, Thingiverse and Printables connected"></a>
-
-## Bring Your Existing Library
-
-Already have folders of STLs, 3MF projects and ZIPs? You don't have to add them one at a time:
-
-- **[Upload files and ZIPs](Upload-files-and-ZIPs)** — a few models at a time, with ZIPs unpacked into models and folders.
-- **[Upload a folder](Upload-a-folder)** — a whole folder tree from the browser, kept as folders, as one model per file or one model per folder.
-- **[Consume folder](Import-a-library-with-the-consume-folder)** — copy a large library into a folder on the server and Thingport imports it on its own.
-
-[Which one should I use?](Bring-your-existing-model-library)
+Printables imports work with no setup. MakerWorld and Thingiverse each need a credential from your own account first. Connect them under **Configuration → Providers** (from the user menu): right-click a provider to connect or disconnect it. Admins can turn any provider off for the whole instance under **Administration → Providers**. See **[docs/PROVIDER_SETUP.md](Provider-setup)** for how to create a Thingiverse Access Token and how to grab a MakerWorld session cookie.
 
 ## Contributing
 
