@@ -3,7 +3,20 @@
 **Getting started**
 
 - [Installation](Installation)
-- [Provider setup](Provider-setup)
+- [Providers](Providers)
+
+**Providers**
+
+- [MakerWorld](MakerWorld)
+- [Printables](Printables)
+- [Thingiverse](Thingiverse)
+- [MyMiniFactory](MyMiniFactory)
+- [Snapmaker Space](Snapmaker-Space)
+- [MakerOnline](MakerOnline)
+- [Creality Cloud](Creality-Cloud)
+- [NexPrint](NexPrint)
+- [Thangs](Thangs)
+- [Cults3D](Cults3D)
 
 **Add your library**
 
@@ -12,10 +25,11 @@
 - [Upload a folder](Upload-a-folder)
 - [Consume folder](Import-a-library-with-the-consume-folder)
 - [Synced collections](Synced-collections)
+- [Bookmarklet](Import-with-a-bookmarklet)
 
 **Features**
 
-- [Importing](Import-from-MakerWorld,-Printables-and-Thingiverse)
+- [Importing](Import-from-MakerWorld,-Printables,-Thingiverse-and-MyMiniFactory)
 - [3D previews](3D-previews)
 - [Organize and search](Organize-and-search)
 - [Dashboard](Dashboard)
@@ -55,6 +69,7 @@
 
 - [Contributing](Contributing-to-Thingport)
 - [Development](Development-setup)
+- [Translating](Translating-Thingport)
 - [Thingport Grab development](Developing-Thingport-Grab)
 
 **Links**

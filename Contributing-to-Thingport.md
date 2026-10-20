@@ -11,7 +11,8 @@ Thanks for taking the time. Bug reports, fixes and features are all welcome.
   first so we can agree on the shape before you write it. It's no fun to have a large PR turned
   down over a design decision that could have been a two-message conversation.
 
-Getting the project running locally is covered in [docs/DEVELOPMENT.md](Development-setup).
+Getting the project running locally is covered in [docs/DEVELOPMENT.md](Development-setup). To translate
+Thingport into your language, see [docs/TRANSLATING.md](Translating-Thingport) -- it needs no code.
 
 ## Workflow
 
