@@ -123,6 +123,7 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 - **[Administration](Administration)**
 - **[System Health](System-Health)**
 - **[API token](Connect-other-apps-with-an-API-token)**
+- **[Connect an AI assistant (MCP)](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/guides/mcp.md)**
 - **[Light and dark themes, in English and Lithuanian](Themes-and-languages)**
 - **[Self-hosted](#installation)**
 
