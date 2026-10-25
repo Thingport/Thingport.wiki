@@ -68,15 +68,15 @@ it shows thumbnails.
 ## Connect an AI assistant
 
 The same token connects an AI assistant to your library over MCP, with the tools you allow in **Token permissions** (the cog next to the token). The tools that
-read are on for a new token; the ones that change your library, such as importing a model, stay off until you turn them
-on. See [Connect an AI assistant with MCP](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/guides/mcp.md).
+read are on for a new token, and so are `save_widget` and `upload_icon`; the others that change your library, such as
+importing a model, stay off until you turn them on. See [Connect an AI assistant with MCP](Connect-an-AI-assistant-with-MCP).
 
 ## What a token can and can't do
 
 - **Read:** anything you can see in Thingport yourself, such as models, collections, tags, search, the dashboard and
   your activity, less whatever you deny it under [Permissions](#choose-what-the-token-can-read).
 - **Not write over the REST API:** any request that would add, change or delete something is refused with
-  `403 API tokens are read-only`. Only the [MCP tools](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/guides/mcp.md) you turn on can change your library, and none of them
+  `403 API tokens are read-only`. Only the [MCP tools](Connect-an-AI-assistant-with-MCP) you turn on can change your library, and none of them
   deletes or overwrites anything.
 - **Not manage itself:** a token can't be used to generate a new token, revoke one or sign in, so a leaked token can't
   be turned into anything more.

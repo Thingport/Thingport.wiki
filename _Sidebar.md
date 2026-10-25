@@ -17,6 +17,8 @@
 - [NexPrint](NexPrint)
 - [Thangs](Thangs)
 - [Cults3D](Cults3D)
+- [eufyMake](eufyMake)
+- [Pinshape](Pinshape)
 
 **Add your library**
 
@@ -31,6 +33,7 @@
 
 - [Importing](Import-from-MakerWorld,-Printables,-Thingiverse-and-MyMiniFactory)
 - [3D previews](3D-previews)
+- [Print quality](Print-quality-checks)
 - [Organize and search](Organize-and-search)
 - [Dashboard](Dashboard)
 - [Profile and activity](Profile-and-activity)
@@ -42,7 +45,7 @@
 - [Storage](Plain-files-on-your-disk)
 - [Multi-user](Multi-user)
 - [Administration](Administration)
-- [Themes and languages](Themes-and-languages)
+- [Themes and languages](Themes,-colours-and-languages)
 
 **Administration**
 
@@ -64,6 +67,8 @@
 **Integrations**
 
 - [API token](Connect-other-apps-with-an-API-token)
+- [AI assistant (MCP)](Connect-an-AI-assistant-with-MCP)
+- [Custom widgets](Custom-dashboard-widgets)
 
 **Contributing**
 

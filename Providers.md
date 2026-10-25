@@ -2,9 +2,12 @@
 
 # Providers
 
-Thingport imports from ten model sites. **MakerWorld**, **Printables** and **Thingiverse** are the main ones and have
-been supported the longest; the rest came later. Each has a page of its own with what it imports, what it needs and how
-to connect it:
+Thingport imports from the model sites below. **MakerWorld**, **Printables** and **Thingiverse** are the main ones and
+have been supported the longest; the rest came later. Each has a page of its own with what it imports, what it needs and
+how to connect it:
+
+<!-- providers:list -->
+<!-- Written by scripts/sync-providers.mjs from providers/: change it there. -->
 
 - <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/makerworld.svg" alt="" width="18" height="18" align="absmiddle"> [MakerWorld](MakerWorld) -- your own session cookie; Thingport Grab connects it for you.
 - <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/printables.svg" alt="" width="18" height="18" align="absmiddle"> [Printables](Printables) -- works out of the box.
@@ -16,11 +19,18 @@ to connect it:
 - <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/nexprint.svg" alt="" width="18" height="18" align="absmiddle"> [NexPrint](NexPrint) -- your own sign-in, renewed as you use the site.
 - <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/thangs.svg" alt="" width="18" height="18" align="absmiddle"> [Thangs](Thangs) -- your own sign-in, which Thingport renews for about a year.
 - <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/cults3d.svg" alt="" width="18" height="18" align="absmiddle"> [Cults3D](Cults3D) -- your own API key, and your browser's sign-in for files.
+- <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/eufymake.svg" alt="" width="18" height="18" align="absmiddle"> [eufyMake](eufyMake) -- no sign-in to import; yours adds your likes.
+- <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/pinshape.svg" alt="" width="18" height="18" align="absmiddle"> [Pinshape](Pinshape) -- your own sign-in, for the files; collections and likes read without it.
+
+<!-- /providers:list -->
 
 Inside Thingport, **About** in a provider's menu under **Configuration → Providers**, or a click on a model's provider
 badge, shows the same in short.
 
 ## At a glance
+
+<!-- providers:table -->
+<!-- Written by scripts/sync-providers.mjs from providers/: change it there. -->
 
 | Provider                                                                                                                                         | Sign-in                         | Thingport Grab | FlareSolverr | Collections | Likes | Sync | Print profiles |
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------- | -------------- | ------------ | ----------- | ----- | ---- | -------------- |
@@ -34,10 +44,14 @@ badge, shows the same in short.
 | <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/nexprint.svg" alt="" width="18" height="18" align="absmiddle"> [NexPrint](NexPrint)                      | Yours                           | Recommended    |              | ✓           |       | ✓    | ✓              |
 | <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/thangs.svg" alt="" width="18" height="18" align="absmiddle"> [Thangs](Thangs)                            | Yours, renewed for a year       | Recommended    | Optional     | ✓           | ✓     | ✓    |                |
 | <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/cults3d.svg" alt="" width="18" height="18" align="absmiddle"> [Cults3D](Cults3D)                         | Your API key + browser sign-in  | Recommended³   |              | Printlists  | ✓     | ✓    |                |
+| <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/eufymake.svg" alt="" width="18" height="18" align="absmiddle"> [eufyMake](eufyMake)                      | Yours, for likes only           | Recommended    |              |             | ✓     | ✓    |                |
+| <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/pinshape.svg" alt="" width="18" height="18" align="absmiddle"> [Pinshape](Pinshape)                      | Yours, for the files            | Recommended    |              | ✓           | ✓     | ✓    |                |
 
 1. Your private Printables collections and your likes are read by Grab, while you're on Printables.
 2. Snapmaker's sign-in lasts a day and only Grab renews it; without Grab you paste a new one every day.
 3. Cults3D's files need your browser's Cloudflare clearance, and Thingport on the same IP address as that browser.
+
+<!-- /providers:table -->
 
 **Sign-in** is what Thingport needs before it can import; "yours" means each user connects their own account.
 
@@ -70,7 +84,7 @@ has [turned off](#turning-a-provider-off) isn't listed.
 
 ## Turning a provider off
 
-Admins choose which providers this Thingport imports from, under **Administration → Providers**. All ten are on by
+Admins choose which providers this Thingport imports from, under **Administration → Providers**. All are on by
 default. Turn one off and nothing new comes from it for anyone: links to it, Thingport Grab and the import queue are
 refused, its synced collections pause, and background jobs skip it. It also disappears from everyone's
 **Configuration → Providers**. Models already imported from it stay as they are, and turning it back on picks up where
