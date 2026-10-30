@@ -21,6 +21,11 @@ how to connect it:
 - <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/cults3d.svg" alt="" width="18" height="18" align="absmiddle"> [Cults3D](Cults3D) -- your own API key, and your browser's sign-in for files.
 - <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/eufymake.svg" alt="" width="18" height="18" align="absmiddle"> [eufyMake](eufyMake) -- no sign-in to import; yours adds your likes.
 - <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/pinshape.svg" alt="" width="18" height="18" align="absmiddle"> [Pinshape](Pinshape) -- your own sign-in, for the files; collections and likes read without it.
+- <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/owlcad.svg" alt="" width="18" height="18" align="absmiddle"> [OwlCAD](OwlCAD) -- no sign-in at all; its CAD projects need Thingport Grab.
+- <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/toymakr3d.svg" alt="" width="18" height="18" align="absmiddle"> [Toymakr3D](Toymakr3D) -- your own sign-in, for the files and your likes; its models read without one.
+- <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/makerables.svg" alt="" width="18" height="18" align="absmiddle"> [Makerables](Makerables) -- no sign-in to import; yours adds your saved projects.
+- <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/cgtrader.svg" alt="" width="18" height="18" align="absmiddle"> [CGTrader](CGTrader) -- your own sign-in, for the files, your likes and your wishlist; Grab or FlareSolverr for its bot check.
+- <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/grabcad.svg" alt="" width="18" height="18" align="absmiddle"> [GrabCAD](GrabCAD) -- your own sign-in, for the files; anyone's likes read without it.
 
 <!-- /providers:list -->
 
@@ -46,10 +51,18 @@ badge, shows the same in short.
 | <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/cults3d.svg" alt="" width="18" height="18" align="absmiddle"> [Cults3D](Cults3D)                         | Your API key + browser sign-in  | Recommended³   |              | Printlists  | ✓     | ✓    |                |
 | <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/eufymake.svg" alt="" width="18" height="18" align="absmiddle"> [eufyMake](eufyMake)                      | Yours, for likes only           | Recommended    |              |             | ✓     | ✓    |                |
 | <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/pinshape.svg" alt="" width="18" height="18" align="absmiddle"> [Pinshape](Pinshape)                      | Yours, for the files            | Recommended    |              | ✓           | ✓     | ✓    |                |
+| <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/owlcad.svg" alt="" width="18" height="18" align="absmiddle"> [OwlCAD](OwlCAD)                            | None                            | Recommended⁴   |              |             |       |      |                |
+| <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/toymakr3d.svg" alt="" width="18" height="18" align="absmiddle"> [Toymakr3D](Toymakr3D)                   | Yours, for the files            | Recommended    |              |             | ✓⁵    | ✓    |                |
+| <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/makerables.svg" alt="" width="18" height="18" align="absmiddle"> [Makerables](Makerables)                | Yours, for saved projects only  | Recommended    |              | Saved       |       | ✓    |                |
+| <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/cgtrader.svg" alt="" width="18" height="18" align="absmiddle"> [CGTrader](CGTrader)                      | Yours, for the files            | Recommended⁶   | Recommended  | Wishlist    | ✓⁶    | ✓    |                |
+| <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/grabcad.svg" alt="" width="18" height="18" align="absmiddle"> [GrabCAD](GrabCAD)                         | Yours, for the files            | Recommended    |              |             | ✓     | ✓    |                |
 
 1. Your private Printables collections and your likes are read by Grab, while you're on Printables.
 2. Snapmaker's sign-in lasts a day and only Grab renews it; without Grab you paste a new one every day.
 3. Cults3D's files need your browser's Cloudflare clearance, and Thingport on the same IP address as that browser.
+4. A gallery item that is a CAD project, rather than a library part, has no stored mesh: OwlCAD's editor builds its file, so Thingport Grab exports it on owlcad.com.
+5. Toymakr3D hands a model's files to signed-in users only, the free ones included, and shows your likes to you alone.
+6. CGTrader shows your likes and wishlist to you alone, and its downloads sit behind AWS's bot check, which Thingport passes with Grab's token from your browser or FlareSolverr's own.
 
 <!-- /providers:table -->
 
@@ -61,9 +74,11 @@ badge, shows the same in short.
 
 [Thingport Grab](Thingport-Grab-browser-extension) is Thingport's browser extension for Chrome, Edge and Firefox. Besides
 importing straight from a model's page, it hands your browser's sign-in to Thingport, so the sites that need one connect
-by just being visited, and stay connected. On MakerOnline it does the downloading itself, so there it's required.
-Sites after MakerWorld, Printables and Thingiverse need one click first: **Enable** next to the site in Grab's popup.
-Install it from the **Downloads** page.
+by just being visited, and stay connected. On MakerOnline it does the downloading itself, so there it's required, and
+on OwlCAD it exports CAD projects from OwlCAD's own editor. Install it from the **Downloads** page and connect it with
+**Pair with Thingport** in its popup: that opens your Thingport in a tab, where you approve that browser, so no password
+is kept in Grab (see [its setup](Thingport-Grab-browser-extension#setup)). Sites after MakerWorld, Printables and Thingiverse
+need one click first, on the site in Grab's popup (a + marks one that's off) or on **Enable all**.
 
 ### FlareSolverr
 
@@ -72,15 +87,21 @@ answering it. [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) gets 
 browser. It's part of the standard Docker Compose stack; its address is set under **Administration → Connections →
 FlareSolverr**, and [System Health](System-Health) checks it. Without it, imports and syncs from those sites
 fail whenever Cloudflare steps in. MakerWorld and Thangs use it only as a fallback, and it can't help with Cults3D.
+CGTrader's downloads sit behind AWS's bot check instead: FlareSolverr gets Thingport a token for it whenever the last
+one is turned down, and without FlareSolverr only the token Grab sends from your browser will do.
 
 ## Connecting a provider
 
 Connect them under **Configuration → Providers**: open the user menu (your avatar, top right) and choose
 **Configuration**, or click one of the provider chips at the bottom of that menu. Right-click a provider to connect or
-disconnect it, or double-click one that isn't connected yet. A green tick means it's connected. A provider your admin
-has [turned off](#turning-a-provider-off) isn't listed.
+disconnect it, or double-click one that isn't connected yet. A green tick means it's connected; a red cross, that it
+isn't or not fully, and hovering it says why. A provider your admin has [turned off](#turning-a-provider-off) isn't
+listed.
 
-![Configuration, Providers section with MakerWorld, Thingiverse, Printables and MyMiniFactory connected](https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/11_configuration_providers.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/03_dashboard_configuration.png">
+  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/03_dashboard_configuration.png" alt="Configuration, Providers section: each site with a green tick when it's connected or a red cross when it isn't" width="100%">
+</picture>
 
 ## Turning a provider off
 

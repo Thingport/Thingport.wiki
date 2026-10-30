@@ -10,8 +10,8 @@ Your profile keeps a record of how you use your library.
 
 From the same page you can change your email and password, connect a
 [single sign-on](Single-sign-on-(OIDC)) provider, see which browsers are connected to
-[Thingport Grab](Thingport-Grab-browser-extension), and generate a read-only [API token](Connect-other-apps-with-an-API-token) to connect
-other apps and dashboards to your library.
+[Thingport Grab](Thingport-Grab-browser-extension), and generate an [API token](Connect-other-apps-with-an-API-token) to connect other apps,
+dashboards and [AI assistants](Connect-an-AI-assistant-with-MCP) to your library.
 
 If one of the [authors](Author-pages) in your library is you, link them to your account: their models then show under
 **My models**, and your profile picks up their bio and cover picture if you haven't set your own.

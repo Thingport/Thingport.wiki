@@ -3,10 +3,13 @@
 **Getting started**
 
 - [Installation](Installation)
-- [Providers](Providers)
+- [Unraid](Install-on-Unraid)
+- [TrueNAS SCALE](Install-on-TrueNAS-SCALE)
+- [CasaOS](Install-on-CasaOS)
 
 **Providers**
 
+- [All providers](Providers)
 - [MakerWorld](MakerWorld)
 - [Printables](Printables)
 - [Thingiverse](Thingiverse)
@@ -19,6 +22,16 @@
 - [Cults3D](Cults3D)
 - [eufyMake](eufyMake)
 - [Pinshape](Pinshape)
+- [OwlCAD](OwlCAD)
+- [Toymakr3D](Toymakr3D)
+- [Makerables](Makerables)
+- [CGTrader](CGTrader)
+- [GrabCAD](GrabCAD)
+
+**Companion apps**
+
+- [Thingport Grab](Thingport-Grab-browser-extension)
+- [Thingport Bridge](Thingport-Bridge)
 
 **Add your library**
 
@@ -31,7 +44,7 @@
 
 **Features**
 
-- [Importing](Import-from-MakerWorld,-Printables,-Thingiverse-and-MyMiniFactory)
+- [Importing](Import-from-MakerWorld,-Printables,-Thingiverse-and-more)
 - [3D previews](3D-previews)
 - [Print quality](Print-quality-checks)
 - [Organize and search](Organize-and-search)
@@ -53,27 +66,28 @@
 - [AI features](AI-categorization-and-descriptions)
 - [Single sign-on](Single-sign-on-(OIDC))
 
-**Platform guides**
-
-- [Unraid](Install-on-Unraid)
-- [TrueNAS SCALE](Install-on-TrueNAS-SCALE)
-- [CasaOS](Install-on-CasaOS)
-
-**Companion apps**
-
-- [Thingport Grab](Thingport-Grab-browser-extension)
-- [Thingport Bridge](Thingport-Bridge)
-
 **Integrations**
 
 - [API token](Connect-other-apps-with-an-API-token)
 - [AI assistant (MCP)](Connect-an-AI-assistant-with-MCP)
 - [Custom widgets](Custom-dashboard-widgets)
+- [Tools](Tools)
+
+**Build for Thingport**
+
+- [Overview](Build-widgets-and-tools)
+- [Your first widget](Your-first-widget)
+- [Your first tool](Your-first-tool)
+- [SDK reference](SDK-reference)
+- [Recipes](Widget-and-tool-recipes)
+- [With an AI assistant](Build-with-an-AI-assistant)
+- [Publishing](Publishing-widgets-and-tools)
 
 **Contributing**
 
 - [Contributing](Contributing-to-Thingport)
 - [Development](Development-setup)
+- [Tool development](Tool-development)
 - [Translating](Translating-Thingport)
 - [Thingport Grab development](Developing-Thingport-Grab)
 

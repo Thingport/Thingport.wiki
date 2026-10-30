@@ -50,7 +50,7 @@ Recommended should be green; anything that isn't means part of Thingport won't w
 
 - **Do not rename the `backend` service/container.** The frontend's nginx config resolves
   it by that exact name over the compose network; renaming it breaks `/api/*` requests.
-- Provider setup (MakerWorld / Thingiverse / MyMiniFactory credentials) works the same as any other install
+- Provider setup (the sign-in, key or token each site needs) works the same as any other install
   -- see [`docs/PROVIDER_SETUP.md`](Providers) in the main repo.
 - To pin a specific build instead of `:latest`, see the tagging note in
   [`docker-compose.deploy.yml`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docker-compose.deploy.yml) and set `BACKEND_IMAGE`/
