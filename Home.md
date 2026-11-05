@@ -3,8 +3,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/thingport-lockup-compact-on-dark.svg">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/thingport-lockup-compact-color.svg" alt="Thingport" width="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/.github/assets/thingport-ascii-dark.gif">
+  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/.github/assets/thingport-ascii-light.gif" alt="Thingport" width="320">
 </picture>
 
 <h3>Your personal 3D model library.</h3>
@@ -122,7 +122,8 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 
 ## Features
 
-- **[Import from 17 sites](Import-from-MakerWorld,-Printables,-Thingiverse-and-more)** — MakerWorld, Printables, Thingiverse, MyMiniFactory, Snapmaker Space, MakerOnline, Creality Cloud, NexPrint, Thangs, Cults3D, eufyMake, Pinshape, OwlCAD, Toymakr3D, Makerables, CGTrader and GrabCAD
+- **[Import from 18 sites](Import-from-MakerWorld,-Printables,-Thingiverse-and-more)** — MakerWorld, Printables, Thingiverse, MyMiniFactory, Snapmaker Space, MakerOnline, Creality Cloud, NexPrint, Thangs, Cults3D, eufyMake, Pinshape, OwlCAD, Toymakr3D, Makerables, CGTrader, GrabCAD and Meshy
+- **[Your own import queue, in one line that survives a restart](Import-from-MakerWorld,-Printables,-Thingiverse-and-more#the-import-queue)**
 - **[Import bookmarklet](Import-with-a-bookmarklet)**
 - **[Synced collections](Synced-collections)**
 - **[Bring your existing library](Bring-your-existing-model-library)**
@@ -130,7 +131,8 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 - **[3D previews](3D-previews)**
 - **[Multicolour models in their own colours](3D-previews)**
 - **[Print quality checks](Print-quality-checks)**
-- **[AI categorization and descriptions](AI-categorization-and-descriptions)**
+- **[Studio: design parts with an AI, or by hand](Studio)**
+- **[AI categorization and descriptions, on a local model or Claude](AI-categorization-and-descriptions)**
 - **[Organize, search and bulk-edit](Organize-and-search)**
 - **[Dashboard](Dashboard)**
 - **[Profile and activity](Profile-and-activity)**
@@ -143,6 +145,7 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 - **[Plain files on your disk](Plain-files-on-your-disk)**
 - **[Repair models whose files are gone](Plain-files-on-your-disk#when-the-files-are-gone)**
 - **[Multi-user](Multi-user)**
+- **[Share collections and chat with your household](Multi-user#sharing-with-each-other)**
 - **[Single sign-on](Single-sign-on-(OIDC))**
 - **[Administration](Administration)**
 - **[System Health](System-Health)**
@@ -159,11 +162,11 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 Thingport ships two small companion apps, each downloadable from the in-app **Downloads** page or GitHub Releases:
 
 - **[Thingport Bridge](Thingport-Bridge)** — a lightweight desktop helper that makes "Open in {Slicer}" work for slicers (Bambu Studio, PrusaSlicer, Cura, Anycubic Slicer Next) whose own URL-protocol handlers won't accept a link from a self-hosted domain.
-- **[Thingport Grab](Thingport-Grab-browser-extension)** — a browser extension for Chrome, Edge and Firefox that imports models from all 17 sites straight from their own pages, without leaving the site (see the screenshots above), and hands Thingport your sign-in on the sites that need one as you use them. **Pair with Thingport** connects it to your instance: Thingport opens in a tab to approve the browser, and no password is saved in the extension. Even without a Thingport instance, it adds a "Download normalized" button to MakerWorld model pages that converts Bambu Studio projects into 3MFs other slicers open with their colours and settings. Get it from the [Chrome Web Store](https://chromewebstore.google.com/detail/nmblahmglpbplmfcggghdgohohlaeiee), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/thingport-grab/) or [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kahfidpmojfocohinlmglnfoaimocbol).
+- **[Thingport Grab](Thingport-Grab-browser-extension)** — a browser extension for Chrome, Edge and Firefox that imports models from all 18 sites straight from their own pages, without leaving the site (see the screenshots above), and hands Thingport your sign-in on the sites that need one as you use them. **Pair with Thingport** connects it to your instance: Thingport opens in a tab to approve the browser, and no password is saved in the extension. Even without a Thingport instance, it adds a "Download normalized" button to MakerWorld model pages that converts Bambu Studio projects into 3MFs other slicers open with their colours and settings. Get it from the [Chrome Web Store](https://chromewebstore.google.com/detail/nmblahmglpbplmfcggghdgohohlaeiee), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/thingport-grab/) or [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kahfidpmojfocohinlmglnfoaimocbol).
 
 ## Provider Setup
 
-MakerWorld needs each user's session cookie, Printables works with no setup, and Thingiverse needs an App Token an admin sets once for the whole instance. Most of the others need a sign-in or key of their own, usually handed over by [Thingport Grab](Thingport-Grab-browser-extension); OwlCAD needs none at all, and eufyMake, MakerOnline and Makerables only for your likes or saved projects. MakerOnline's files come only through Grab, and so do OwlCAD's CAD projects. Printables, Thingiverse and MyMiniFactory work best with FlareSolverr, and CGTrader needs Grab or FlareSolverr to get its downloads past AWS's bot check. Connect them under **Configuration → Providers** (from the user menu): right-click a provider to connect it, or choose **About** for what it needs. All 17 are on by default; admins can turn any of them off for the whole instance under **Administration → Providers**. See **[docs/PROVIDER_SETUP.md](Providers)** for a comparison of them all, and a setup page for each.
+MakerWorld needs each user's session cookie, Printables works with no setup, and Thingiverse needs an App Token an admin sets once for the whole instance. Most of the others need a sign-in or key of their own, usually handed over by [Thingport Grab](Thingport-Grab-browser-extension); OwlCAD needs none at all, and eufyMake, MakerOnline and Makerables only for your likes or saved projects. MakerOnline's files come only through Grab, and so do OwlCAD's CAD projects. Printables, Thingiverse and MyMiniFactory work best with FlareSolverr, and CGTrader needs Grab or FlareSolverr to get its downloads past AWS's bot check. Connect them under **Configuration → Providers** (from the user menu): right-click a provider to connect it, or choose **About** for what it needs. All 18 are on by default; admins can turn any of them off for the whole instance under **Administration → Providers**. See **[docs/PROVIDER_SETUP.md](Providers)** for a comparison of them all, and a setup page for each.
 
 ## Contributing
 
@@ -183,6 +186,11 @@ Thingport locally with hot reload. Adding a model site is in
       <a href="https://github.com/Ruivalim"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/icons/github.svg" width="16" height="16" alt="GitHub"></a>&nbsp;
       <a href="https://ruivalim.com.br"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/icons/website.svg" width="16" height="16" alt="Website"></a>&nbsp;
       <a href="https://www.linkedin.com/in/rui-valim/"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/icons/linkedin.svg" width="16" height="16" alt="LinkedIn"></a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://github.com/kreativmonkey"><img src="https://avatars.githubusercontent.com/u/8607439?v=4&s=160" width="80" height="80" alt="Sebastian"></a><br>
+      <sub><b>kreativmonkey</b></sub><br>
+      <a href="https://github.com/kreativmonkey"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/icons/github.svg" width="16" height="16" alt="GitHub"></a>
     </td>
   </tr>
 </table>

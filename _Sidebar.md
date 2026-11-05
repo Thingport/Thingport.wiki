@@ -27,6 +27,7 @@
 - [Makerables](Makerables)
 - [CGTrader](CGTrader)
 - [GrabCAD](GrabCAD)
+- [Meshy](Meshy)
 
 **Companion apps**
 
@@ -72,6 +73,7 @@
 - [AI assistant (MCP)](Connect-an-AI-assistant-with-MCP)
 - [Custom widgets](Custom-dashboard-widgets)
 - [Tools](Tools)
+- [Studio](Studio)
 
 **Build for Thingport**
 
