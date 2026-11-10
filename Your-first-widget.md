@@ -281,4 +281,4 @@ them back as the files a widget is shared as, and this is its metadata:
   `onResize` for a panel that changes shape.
 - [Recipes](Widget-and-tool-recipes): a panel of the library's totals, and one following an OctoPrint printer.
 - [Your first tool](Your-first-tool), for something that opens in its own window.
-- [Publishing](Publishing-widgets-and-tools), to offer it to every Thingport.
+- [Publishing](Publishing-widgets-and-tools), to offer it to every Thingport instance.

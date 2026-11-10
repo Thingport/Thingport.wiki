@@ -2,22 +2,17 @@
 
 ## Installation
 
-> Step-by-step guides for Docker Compose, Unraid, TrueNAS SCALE and CasaOS are also on the
-> **[Thingport website](https://thingport.net/docs/)**.
+<p align="center">
+  <a href="Install-on-Unraid"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-unraid-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-unraid-light.webp" width="263" alt="Install on Unraid"></picture></a>
+  <a href="Install-on-TrueNAS-SCALE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-truenas-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-truenas-light.webp" width="263" alt="Install on TrueNAS SCALE"></picture></a>
+  <a href="Install-on-CasaOS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-casaos-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-casaos-light.webp" width="263" alt="Install on CasaOS"></picture></a>
+</p>
+
+These guides, and the one for Docker Compose below, are also on the **[Thingport website](https://thingport.net/docs/)**.
 
 ### Docker Compose
 
 Runs entirely from the pre-built images on GHCR -- no local build, no git clone needed. Works on any Docker host, including a NAS (Synology, QNAP, Unraid, etc).
-
-> **Unraid users:** see [docs/install/unraid/README.md](Install-on-Unraid) for an Unraid-flavored compose
-> file (appdata paths, Docker tab icons/WebUI) and Compose plugin setup steps.
->
-> **TrueNAS SCALE users:** see [docs/install/truenas/README.md](Install-on-TrueNAS-SCALE) for a TrueNAS-flavored
-> compose file (dataset-backed appdata paths) and both the Custom App (YAML) and SSH setup
-> steps.
->
-> **CasaOS users:** see [docs/install/casaos/README.md](Install-on-CasaOS) for a CasaOS-flavored compose
-> file (`/DATA/AppData` appdata paths) and both the customized-app and SSH setup steps.
 
 Create a folder for Thingport and add these two files to it:
 

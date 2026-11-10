@@ -28,6 +28,9 @@
 - [CGTrader](CGTrader)
 - [GrabCAD](GrabCAD)
 - [Meshy](Meshy)
+- [PIXUP](PIXUP)
+- [Fab365](Fab365)
+- [3DExport](3DExport)
 
 **Companion apps**
 
@@ -55,9 +58,12 @@
 - [Open in your slicer](Open-in-your-slicer)
 - [Normalized 3MFs](Normalized-MakerWorld-3MFs)
 - [Supporting files](Everything-to-print-it)
+- [Licences](Licences)
 - [Download as ZIP](Download-as-ZIP)
 - [Storage](Plain-files-on-your-disk)
 - [Multi-user](Multi-user)
+- [Social features](Social-features)
+- [Connected instances](Connected-instances)
 - [Administration](Administration)
 - [Themes and languages](Themes,-colours-and-languages)
 
@@ -66,6 +72,7 @@
 - [System Health](System-Health)
 - [AI features](AI-categorization-and-descriptions)
 - [Single sign-on](Single-sign-on-(OIDC))
+- [Set up connected instances](Set-up-connected-instances)
 
 **Integrations**
 
