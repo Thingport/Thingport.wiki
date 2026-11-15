@@ -21,6 +21,8 @@ Supported slicers:
 - Elegoo Slicer
 - Snapmaker Orca
 - eufyMake Studio
+- QIDI Studio
+- Flash Studio (Flashforge's Flash Studio Desktop)
 
 Switch on the ones you have installed under **Configuration → Slicer**, from the user menu: double-click a slicer, or
 right-click it and choose **Activate** (or **Deactivate**). With none switched on, or only **Other / Manual**, the
@@ -28,11 +30,15 @@ button downloads the file instead, for when you'd rather open files yourself.
 
 ## Thingport Bridge
 
-Bambu Studio, PrusaSlicer, Cura and Anycubic Slicer Next won't open a link from a self-hosted server on their own.
+Bambu Studio, PrusaSlicer, Cura and Anycubic Slicer Next won't open a link from a self-hosted server on their own, and
+QIDI Studio asks each time whether to trust it.
 [Thingport Bridge](Thingport-Bridge) is a small helper app for Windows, macOS and Linux that takes the link from
-Thingport and opens the file in the slicer. Download it from Thingport's **Downloads** page.
+Thingport and opens the file in the slicer. Download it from Thingport's **Downloads** page. To
+[update it](Thingport-Bridge#update), install the new version over the old one; a notification tells you when
+there's a newer one.
 
-OrcaSlicer, Creality Print, Elegoo Slicer, Snapmaker Orca and eufyMake Studio download the link themselves. When one
+OrcaSlicer, Creality Print, Elegoo Slicer, Snapmaker Orca, eufyMake Studio and Flash Studio download the link
+themselves. When one
 can't, for instance because it doesn't trust your instance's certificate, send it through the Bridge too: right-click
 it under **Configuration → Slicer** and switch on **Through Thingport Bridge**. Every way of opening a model in that
 slicer then goes through the Bridge, which downloads the file and hands it over. Slicers that open through the Bridge
@@ -46,11 +52,12 @@ Studio and OrcaSlicer offer to put on filaments when they open it, and as per-fa
 OrcaSlicer and PrusaSlicer put on filament slots straight away. A model with more than 16 colours, more than a slicer
 has filament slots for, keeps only the colour group. Downloaded as an STL, it keeps only its shape.
 
-## MakerWorld models in other slicers
+## Files from other slicers
 
-MakerWorld files are Bambu Studio projects, which many other slicers open without their colours or print settings. For
-those, Thingport offers **Open normalized**, which opens a converted copy instead. See
-[normalized MakerWorld 3MFs](Normalized-MakerWorld-3MFs).
+A 3MF made in one slicer, such as a MakerWorld model made in Bambu Studio, can open in another without its colours,
+parts or print settings. When yours would, Thingport offers **Open adapted**, which opens a copy made for your slicer
+instead, and for your printer where the slicer takes one. Right-click a slicer under **Configuration → Slicer** to
+switch its **Open adapted** off or on, and to pick its **Printer**. See [adapted 3MFs](Adapted-3MFs).
 
 Opening a model in a slicer counts towards its prints on the [dashboard](Dashboard) and shows up in your
 [activity](Profile-and-activity).

@@ -31,6 +31,8 @@
 - [PIXUP](PIXUP)
 - [Fab365](Fab365)
 - [3DExport](3DExport)
+- [QIDI Maker](QIDI-Maker)
+- [VoxelShare](VoxelShare)
 
 **Companion apps**
 
@@ -56,7 +58,7 @@
 - [Profile and activity](Profile-and-activity)
 - [Author pages](Author-pages)
 - [Open in your slicer](Open-in-your-slicer)
-- [Normalized 3MFs](Normalized-MakerWorld-3MFs)
+- [Adapted 3MFs](Adapted-3MFs)
 - [Supporting files](Everything-to-print-it)
 - [Licences](Licences)
 - [Download as ZIP](Download-as-ZIP)
@@ -73,6 +75,8 @@
 - [AI features](AI-categorization-and-descriptions)
 - [Single sign-on](Single-sign-on-(OIDC))
 - [Set up connected instances](Set-up-connected-instances)
+- [Migrate](Move-to-another-Thingport-instance)
+- [Migrate from Manyfold](Move-from-Manyfold)
 
 **Integrations**
 

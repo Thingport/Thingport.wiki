@@ -55,7 +55,8 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 ## Features
 
 - **[A library that keeps everything](Organize-and-search)**: models, files, print profiles, collections, tags, authors and [licences](Licences), with 3D previews, search and bulk editing
-- **[Imports from 21 sites](Import-from-MakerWorld,-Printables,-Thingiverse-and-more)**: MakerWorld, Printables, Thingiverse, MyMiniFactory and 17 more, with [synced collections](Synced-collections)
+- **[Imports from 23 sites](Import-from-MakerWorld,-Printables,-Thingiverse-and-more)**: MakerWorld, Printables, Thingiverse, MyMiniFactory and 19 more, with [synced collections](Synced-collections)
+- **[Opens in your slicer as if it were made there](Adapted-3MFs)**: a 3MF from any site, adapted to your slicer and the printer you print on
 - **[AI that tidies up](AI-categorization-and-descriptions)**: better descriptions and categories, on a local model or Claude
 - **[Studio, a CAD of its own](Studio)**: describe a part in one prompt and the AI builds it, or design it by hand
 - **[Print quality checks](Print-quality-checks)**: problems found before you slice
@@ -81,7 +82,7 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 ## Guides
 
 <p align="center">
-  <a href="Providers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/provider-setup-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/provider-setup-light.webp" width="400" alt="Provider setup: what each of the 21 sites needs, side by side"></picture></a>
+  <a href="Providers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/provider-setup-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/provider-setup-light.webp" width="400" alt="Provider setup: what each of the 23 sites needs, side by side"></picture></a>
   <a href="Connected-instances"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/connected-instances-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/connected-instances-light.webp" width="400" alt="Connect with other Thingport instances"></picture></a>
 </p>
 
