@@ -58,9 +58,10 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 - **[Imports from 23 sites](Import-from-MakerWorld,-Printables,-Thingiverse-and-more)**: MakerWorld, Printables, Thingiverse, MyMiniFactory and 19 more, with [synced collections](Synced-collections)
 - **[Opens in your slicer as if it were made there](Adapted-3MFs)**: a 3MF from any site, adapted to your slicer and the printer you print on
 - **[AI that tidies up](AI-categorization-and-descriptions)**: better descriptions and categories, on a local model or Claude
-- **[Studio, a CAD of its own](Studio)**: describe a part in one prompt and the AI builds it, or design it by hand
+- **[Studio, a CAD of its own](Studio)**: describe a part in one prompt and the AI builds it, or design it by hand; open a 3MF with its plates and colours, and give it the print settings it goes to your slicer with
 - **[Print quality checks](Print-quality-checks)**: problems found before you slice
-- **[Tools](Tools) and [OpenSCAD](Everything-to-print-it#models-you-can-generate-again)**: planners, generators and calculators, and models that come with an OpenSCAD script, customized in the library
+- **[Send to your printer](Send-to)**: a file from the model's page to OctoPrint, Klipper, PrusaLink or a webhook
+- **[Tools](Tools) and [OpenSCAD](Everything-to-print-it#models-you-can-generate-again)**: planners, generators and calculators, a print queue and filament shelf the household shares, notes and a 3D printing wiki, and models that come with an OpenSCAD script, customized in the library
 - **[Share it](Multi-user)**: with your household, or with [other Thingport instances](Connected-instances) you connect to
 
 **[More features…](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/FEATURES.md)**

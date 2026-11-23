@@ -6,6 +6,7 @@
 - [Unraid](Install-on-Unraid)
 - [TrueNAS SCALE](Install-on-TrueNAS-SCALE)
 - [CasaOS](Install-on-CasaOS)
+- [Reverse proxy](Behind-a-reverse-proxy)
 
 **Providers**
 
@@ -58,8 +59,10 @@
 - [Profile and activity](Profile-and-activity)
 - [Author pages](Author-pages)
 - [Open in your slicer](Open-in-your-slicer)
+- [Send to](Send-to)
 - [Adapted 3MFs](Adapted-3MFs)
 - [Supporting files](Everything-to-print-it)
+- [File kinds](File-kinds)
 - [Licences](Licences)
 - [Download as ZIP](Download-as-ZIP)
 - [Storage](Plain-files-on-your-disk)
