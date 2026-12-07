@@ -27,6 +27,12 @@ A self-hosted library that imports, organises, designs, and never loses your fav
   <a href="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/regression.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTautvydasDerzinskas%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fregression.json" alt="Regression: latest build"></a>
 </p>
 
+<p>
+  <a href="https://demo.thingport.net"><img src="https://img.shields.io/badge/Live_demo-008a00" alt="Live demo"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/chip-divider-dark.svg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/chip-divider-light.svg" width="13" height="20" alt=""></picture>
+  Hosted by <a href="https://www.simafri.com/en/managed-vps/" rel="sponsored">Simafri</a> (managed VPS hosting)
+</p>
+
 </div>
 
 ## About
@@ -44,6 +50,10 @@ Your collection stays yours — offline, organised, and ready whenever you need 
 ## Demo
 
 <p align="center">
+  <a href="https://demo.thingport.net"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/live-demo-compact-dark.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/live-demo-compact-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/live-demo-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/live-demo-light.webp" width="810" alt="Live demo: try Thingport in your browser at demo.thingport.net, nothing to install"></picture></a>
+</p>
+
+<p align="center">
   <a href="https://www.youtube.com/watch?v=8g-JoWckL2Y"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/demo-video-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/demo-video-light.webp" width="400" alt="Watch the demo video on YouTube"></picture></a>
   <a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/SCREENSHOTS.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/screenshots-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/screenshots-light.webp" width="400" alt="Screenshots of the app, page by page, in light and dark"></picture></a>
 </p>
@@ -55,14 +65,15 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 ## Features
 
 - **[A library that keeps everything](Organize-and-search)**: models, files, print profiles, collections, tags, authors and [licences](Licences), with 3D previews, search and bulk editing
-- **[Imports from 23 sites](Import-from-MakerWorld,-Printables,-Thingiverse-and-more)**: MakerWorld, Printables, Thingiverse, MyMiniFactory and 19 more, with [synced collections](Synced-collections)
+- **[Imports from 25 sites](Import-from-MakerWorld,-Printables,-Thingiverse-and-more)**: MakerWorld, Printables, Thingiverse, MyMiniFactory and 21 more, with [synced collections](Synced-collections)
 - **[Opens in your slicer as if it were made there](Adapted-3MFs)**: a 3MF from any site, adapted to your slicer and the printer you print on
 - **[AI that tidies up](AI-categorization-and-descriptions)**: better descriptions and categories, on a local model or Claude
 - **[Studio, a CAD of its own](Studio)**: describe a part in one prompt and the AI builds it, or design it by hand; open a 3MF with its plates and colours, and give it the print settings it goes to your slicer with
 - **[Print quality checks](Print-quality-checks)**: problems found before you slice
 - **[Send to your printer](Send-to)**: a file from the model's page to OctoPrint, Klipper, PrusaLink or a webhook
+- **[Publish to ten sites](Publish-to-MakerWorld,-Printables,-Thingiverse,-Creality-Cloud,-NexPrint,-QIDI-Maker,-VoxelShare,-Snapmaker-Space,-MakerOnline-and-eufyMake)**: send your own models to MakerWorld, Printables, Thingiverse and seven more, each 3MF checked the way the site will check it
 - **[Tools](Tools) and [OpenSCAD](Everything-to-print-it#models-you-can-generate-again)**: planners, generators and calculators, a print queue and filament shelf the household shares, notes and a 3D printing wiki, and models that come with an OpenSCAD script, customized in the library
-- **[Share it](Multi-user)**: with your household, or with [other Thingport instances](Connected-instances) you connect to
+- **[Share it](Multi-user)**: with your household, or with [other Thingport instances](Connected-instances) you connect to, chat rooms included
 
 **[More features…](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/FEATURES.md)**
 
@@ -83,7 +94,7 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 ## Guides
 
 <p align="center">
-  <a href="Providers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/provider-setup-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/provider-setup-light.webp" width="400" alt="Provider setup: what each of the 23 sites needs, side by side"></picture></a>
+  <a href="Providers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/provider-setup-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/provider-setup-light.webp" width="400" alt="Provider setup: what each of the 25 sites needs, side by side"></picture></a>
   <a href="Connected-instances"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/connected-instances-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/connected-instances-light.webp" width="400" alt="Connect with other Thingport instances"></picture></a>
 </p>
 

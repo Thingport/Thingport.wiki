@@ -34,6 +34,8 @@
 - [3DExport](3DExport)
 - [QIDI Maker](QIDI-Maker)
 - [VoxelShare](VoxelShare)
+- [YouMagine](YouMagine)
+- [Redpah](Redpah)
 
 **Companion apps**
 
@@ -61,6 +63,7 @@
 - [Open in your slicer](Open-in-your-slicer)
 - [Send to](Send-to)
 - [Adapted 3MFs](Adapted-3MFs)
+- [Publishing](Publish-to-MakerWorld,-Printables,-Thingiverse,-Creality-Cloud,-NexPrint,-QIDI-Maker,-VoxelShare,-Snapmaker-Space,-MakerOnline-and-eufyMake)
 - [Supporting files](Everything-to-print-it)
 - [File kinds](File-kinds)
 - [Licences](Licences)
