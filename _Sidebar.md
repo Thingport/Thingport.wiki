@@ -6,6 +6,7 @@
 - [Unraid](Install-on-Unraid)
 - [TrueNAS SCALE](Install-on-TrueNAS-SCALE)
 - [CasaOS](Install-on-CasaOS)
+- [Move to one container](Move-to-one-container)
 - [Reverse proxy](Behind-a-reverse-proxy)
 
 **Providers**

@@ -17,6 +17,11 @@ details and collections need nothing; its files and your likes go only to a sign
 
 - A model comes in like a MakerWorld one: its print profile's 3MF, as a file tagged with the profile. Another profile,
   or the designer's or all profiles, adds more; a model without print profiles brings its model files instead.
+- **Other files.** What a profile's zip or the model's files hold beside the model -- a README,
+  instructions, another model file -- comes in as [supporting files](Everything-to-print-it), up to the
+  [limit on a site's files](Plain-files-on-your-disk#site-files-kept-per-model), for a profile added later too. A model
+  without profiles whose files hold no mesh or laser file stands on its G-code, CAD files or scripts instead. A lost
+  one comes back from the model's page, which downloads the model and its profiles again.
 - Collections, private ones included, read with nothing; your likes, through your sign-in.
 - Its 3MFs are Creality Print projects; other slicers open them as [adapted 3MFs](Adapted-3MFs), and Thingport
   Grab downloads them adapted on Creality Cloud itself, once you allow it there.

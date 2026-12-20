@@ -54,7 +54,7 @@ Your collection stays yours — offline, organised, and ready whenever you need 
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=8g-JoWckL2Y"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/demo-video-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/demo-video-light.webp" width="400" alt="Watch the demo video on YouTube"></picture></a>
+  <a href="https://www.youtube.com/watch?v=runIMF5ncWw"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/demo-video-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/demo-video-light.webp" width="400" alt="Watch the demo video on YouTube"></picture></a>
   <a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/SCREENSHOTS.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/screenshots-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/screenshots-light.webp" width="400" alt="Screenshots of the app, page by page, in light and dark"></picture></a>
 </p>
 
@@ -64,7 +64,7 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 
 ## Features
 
-- **[A library that keeps everything](Organize-and-search)**: models, files, print profiles, collections, tags, authors and [licences](Licences), with 3D previews, search and bulk editing
+- **[A library that keeps everything](Organize-and-search)**: models, files, [everything to print them](Everything-to-print-it), print profiles, collections, tags, authors and [licences](Licences), with 3D previews, search and bulk editing
 - **[Imports from 25 sites](Import-from-MakerWorld,-Printables,-Thingiverse-and-more)**: MakerWorld, Printables, Thingiverse, MyMiniFactory and 21 more, with [synced collections](Synced-collections)
 - **[Opens in your slicer as if it were made there](Adapted-3MFs)**: a 3MF from any site, adapted to your slicer and the printer you print on
 - **[AI that tidies up](AI-categorization-and-descriptions)**: better descriptions and categories, on a local model or Claude
