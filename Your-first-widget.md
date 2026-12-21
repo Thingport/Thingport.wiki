@@ -43,7 +43,7 @@ filled in from the labels; the English left in them is what shows if the labels 
 
 <!-- sdk:example first-widget/widget.html -->
 
-[`first-widget/widget.html`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/first-widget/widget.html)
+[`first-widget/widget.html`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/first-widget/widget.html)
 
 ```html
 <style>
@@ -128,7 +128,7 @@ Replace the **Script** with this:
 
 <!-- sdk:example first-widget/widget.js -->
 
-[`first-widget/widget.js`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/first-widget/widget.js)
+[`first-widget/widget.js`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/first-widget/widget.js)
 
 ```js
 // @ts-check
@@ -197,7 +197,7 @@ What it does:
   and `stopped` keeps a list that arrives after that from being written into a panel that's gone.
 
 The first two lines are for an editor of your own, and Thingport ignores them. Put
-[`thingport.d.ts`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/thingport.d.ts) beside the script, point the `import()` at it, and VS Code and other
+[`thingport.d.ts`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/thingport.d.ts) beside the script, point the `import()` at it, and VS Code and other
 editors complete `thingport.` and flag a misspelt member or a wrong argument.
 
 ## 6. The labels
@@ -206,7 +206,7 @@ Under **Labels**, choose **Start with English** and replace the file with this:
 
 <!-- sdk:example first-widget/locales/en.json -->
 
-[`first-widget/locales/en.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/first-widget/locales/en.json)
+[`first-widget/locales/en.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/first-widget/locales/en.json)
 
 ```json
 {
@@ -243,7 +243,7 @@ them back as the files a widget is shared as, and this is its metadata:
 
 <!-- sdk:example first-widget/widget.json -->
 
-[`first-widget/widget.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/first-widget/widget.json)
+[`first-widget/widget.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/first-widget/widget.json)
 
 ```json
 {

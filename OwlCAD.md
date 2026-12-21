@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/owlcad.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/owlcad.svg" alt="" width="36" height="36" align="absmiddle"> OwlCAD
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/owlcad.svg" alt="" width="36" height="36" align="absmiddle"> OwlCAD
 
 A parametric CAD app that runs in the browser, at [owlcad.com](https://owlcad.com). Its
 [gallery](https://owlcad.com/gallery) holds two quite different things: a large library of CC0 and CC-BY **parts**,

@@ -69,8 +69,8 @@ them), or what something else answered with.
    answers, and you get a notification when they do.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/48_connect_link.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/48_connect_link.png" alt="Connect to an instance: the other instance's name and key, The keys match, a note, and Keep a link open" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/48_connect_link.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/48_connect_link.png" alt="Connect to an instance: the other instance's name and key, The keys match, a note, and Keep a link open" width="100%">
 </picture>
 
 The key is how the two instances know each other. Comparing it matters most over plain HTTP, where someone in between
@@ -110,8 +110,8 @@ key, who asked and their note. You can also open it in place under **Requests â†
 - **Block** declines it without telling them, and drops whatever that instance sends later.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/49_request_link.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/49_request_link.png" alt="A request to connect, reaching this instance through its link: its key, who asked and their note, and Block, Decline and Approve" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/49_request_link.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/49_request_link.png" alt="A request to connect, reaching this instance through its link: its key, who asked and their note, and Block, Decline and Approve" width="100%">
 </picture>
 
 A request is only checked once you open it: until then Thingport doesn't contact the instance that sent it. Opening
@@ -182,8 +182,8 @@ copied to your library.
 ## Partners
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/47_admin_partners.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/47_admin_partners.png" alt="Administration, Social: Connected instances with Partners, one reaching this instance through its link" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/47_admin_partners.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/47_admin_partners.png" alt="Administration, Social: Connected instances with Partners, one reaching this instance through its link" width="100%">
 </picture>
 
 Connected instances are under **Partners**, with when they connected and when they were last heard from. Each one's â‹®

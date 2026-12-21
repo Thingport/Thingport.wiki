@@ -8,8 +8,8 @@ makerspace's, or with the one at work. Your instance doesn't need to be on the i
 connect with an instance that is, and works just as well.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/43_explore_everywhere.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/43_explore_everywhere.png" alt="Explore showing people, models and collections from this instance and a connected one, each marked with the instance it's on" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/43_explore_everywhere.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/43_explore_everywhere.png" alt="Explore showing people, models and collections from this instance and a connected one, each marked with the instance it's on" width="100%">
 </picture>
 
 Two connected instances are **partners**. An admin approves every partner, nothing private ever leaves an instance, and
@@ -36,9 +36,9 @@ up, see the [connected instances guide](Set-up-connected-instances).
 
 <table>
   <tr>
-    <td width="33%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/44_partner_model.png"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/44_partner_model.png" width="100%" alt="A partner's model: its picture, description and collections, who shares it and where, Copy to my library and Download file"></picture><br><sub><b>A partner's model</b>, to download or copy</sub></td>
-    <td width="33%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/45_partner_profile.png"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/45_partner_profile.png" width="100%" alt="The profile of a person on a connected instance: cover, avatar, the instance they're on, their handle, Message, bio and shared models"></picture><br><sub><b>A partner's profile</b>, with their handle</sub></td>
-    <td width="33%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/46_chat_partner.png"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/46_chat_partner.png" width="100%" alt="A private room with people from two instances, a partner's person marked with their instance, models sent in messages"></picture><br><sub><b>A room</b> across two instances</sub></td>
+    <td width="33%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/44_partner_model.png"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/44_partner_model.png" width="100%" alt="A partner's model: its picture, description and collections, who shares it and where, Copy to my library and Download file"></picture><br><sub><b>A partner's model</b>, to download or copy</sub></td>
+    <td width="33%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/45_partner_profile.png"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/45_partner_profile.png" width="100%" alt="The profile of a person on a connected instance: cover, avatar, the instance they're on, their handle, Message, bio and shared models"></picture><br><sub><b>A partner's profile</b>, with their handle</sub></td>
+    <td width="33%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/46_chat_partner.png"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/46_chat_partner.png" width="100%" alt="A private room with people from two instances, a partner's person marked with their instance, models sent in messages"></picture><br><sub><b>A room</b> across two instances</sub></td>
   </tr>
 </table>
 
@@ -53,8 +53,8 @@ connection open to it. Whatever the partner would send yours, or fetch from it, 
 Your router sees only an answer to something your instance asked for, so it lets it through.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/connected-instances-link-dark.svg">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/connected-instances-link-light.svg" alt="A home instance behind its router keeps a link open to an instance on the internet. The instance on the internet can't reach the home one directly, so its requests travel down the link, and the answers come back up it." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/connected-instances-link-dark.svg">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/connected-instances-link-light.svg" alt="A home instance behind its router keeps a link open to an instance on the internet. The instance on the internet can't reach the home one directly, so its requests travel down the link, and the answers come back up it." width="100%">
 </picture>
 
 - **No port forwarding, domain or certificate.** A Thingport instance on a Raspberry Pi, a NAS or an old laptop at home
@@ -72,8 +72,8 @@ Your router sees only an answer to something your instance asked for, so it lets
 
 <table>
   <tr>
-    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/48_connect_link.png"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/48_connect_link.png" width="100%" alt="Connect to an instance, with the other instance's key and the Keep a link open switch turned on"></picture><br><sub><b>Connecting from home</b>, with <b>Keep a link open</b> on</sub></td>
-    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/47_admin_partners.png"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/47_admin_partners.png" width="100%" alt="Partners in Administration, Social, a home instance listed with its link open"></picture><br><sub><b>Partners</b>, with the link and whether it's open</sub></td>
+    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/48_connect_link.png"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/48_connect_link.png" width="100%" alt="Connect to an instance, with the other instance's key and the Keep a link open switch turned on"></picture><br><sub><b>Connecting from home</b>, with <b>Keep a link open</b> on</sub></td>
+    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/47_admin_partners.png"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/47_admin_partners.png" width="100%" alt="Partners in Administration, Social, a home instance listed with its link open"></picture><br><sub><b>Partners</b>, with the link and whether it's open</sub></td>
   </tr>
 </table>
 
@@ -102,8 +102,8 @@ database was reset, or something in between swapped it) is no longer believed un
 **Check connection** says so.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/49_request_link.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/49_request_link.png" alt="A request to connect from a home instance, reaching this one through its link, with its key to compare and Approve" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/49_request_link.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/49_request_link.png" alt="A request to connect from a home instance, reaching this one through its link, with its key to compare and Approve" width="100%">
 </picture>
 
 A request through a link can name any address, so its key is all that tells you who sent it. When it names an address

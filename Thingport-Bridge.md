@@ -34,9 +34,9 @@ auth token in that URL.
 ## Quick install (no shell commands)
 
 Download the latest Bridge binary for your OS from the
-[`bridge-latest` release](https://github.com/TautvydasDerzinskas/Thingport/releases/tag/bridge-latest)
+[`bridge-latest` release](https://github.com/Thingport/Thingport/releases/tag/bridge-latest)
 (also linked from the in-app Download page) and run it once. Each build has its own version
-(`thingport-bridge --version`; changes in [CHANGELOG.md](https://github.com/TautvydasDerzinskas/Thingport/blob/main/bridge/CHANGELOG.md)). Running it registers the
+(`thingport-bridge --version`; changes in [CHANGELOG.md](https://github.com/Thingport/Thingport/blob/main/bridge/CHANGELOG.md)). Running it registers the
 `thingport://` protocol handler and copies the binary into a stable location:
 
 - Windows: `%LOCALAPPDATA%\Thingport\Bridge\thingport-bridge.exe`
@@ -93,8 +93,8 @@ To see which version you have:
 - Linux: `~/.local/bin/thingport-bridge --version`
 
 The newest is on the
-[`bridge-latest` release](https://github.com/TautvydasDerzinskas/Thingport/releases/tag/bridge-latest), and what each
-version changed is in [CHANGELOG.md](https://github.com/TautvydasDerzinskas/Thingport/blob/main/bridge/CHANGELOG.md).
+[`bridge-latest` release](https://github.com/Thingport/Thingport/releases/tag/bridge-latest), and what each
+version changed is in [CHANGELOG.md](https://github.com/Thingport/Thingport/blob/main/bridge/CHANGELOG.md).
 
 ## Uninstall
 

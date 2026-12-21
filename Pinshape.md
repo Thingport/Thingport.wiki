@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/pinshape.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/pinshape.svg" alt="" width="36" height="36" align="absmiddle"> Pinshape
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/pinshape.svg" alt="" width="36" height="36" align="absmiddle"> Pinshape
 
 A long-running community model site, now run by MatterHackers, at [pinshape.com](https://pinshape.com): free models,
 and collections anyone can follow. Its models, collections and likes are anyone's to read; its files go only to a

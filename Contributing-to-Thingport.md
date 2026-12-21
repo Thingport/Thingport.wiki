@@ -106,7 +106,7 @@ request, and `@coderabbitai resume` to start them again.
 ## Adding a provider
 
 A provider is a model site Thingport imports from. How they're built, the approaches the existing ones take and the
-checklist for a new one are in [docs/PROVIDER_DEVELOPMENT.md](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md). Open an issue first.
+checklist for a new one are in [docs/PROVIDER_DEVELOPMENT.md](https://github.com/Thingport/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md). Open an issue first.
 
 ## Adding a tool
 
@@ -118,25 +118,25 @@ users' browsers, so it's read before it's merged.
 
 Studio, the CAD page, has one rule: everything a person can do to a design is a command, which is also an MCP tool, so
 an AI can do it too. How that's built and the steps for a new command are in
-[docs/STUDIO_DEVELOPMENT.md](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/STUDIO_DEVELOPMENT.md).
+[docs/STUDIO_DEVELOPMENT.md](https://github.com/Thingport/Thingport/blob/main/docs/STUDIO_DEVELOPMENT.md).
 
 ## Updating the printer catalogue
 
 The printers Thingport knows, their beds and each slicer's names for them, are built from the slicers' own profiles
 by `npm run printers:update` and committed. How it's built and how to update it or add a slicer are in
-[docs/PRINTERS_DEVELOPMENT.md](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/PRINTERS_DEVELOPMENT.md).
+[docs/PRINTERS_DEVELOPMENT.md](https://github.com/Thingport/Thingport/blob/main/docs/PRINTERS_DEVELOPMENT.md).
 
 ## Working on social features
 
 Connected Thingport instances see each other's people as if they were on one instance, so every social feature has to
 work for a partner's people too. Each social route says how it crosses to partners in
 `backend/src/federation/socialSurfaces.ts`, and a test fails for one that doesn't. How it's built, the security rules
-and the steps for a federating feature are in [docs/FEDERATION_DEVELOPMENT.md](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/FEDERATION_DEVELOPMENT.md).
+and the steps for a federating feature are in [docs/FEDERATION_DEVELOPMENT.md](https://github.com/Thingport/Thingport/blob/main/docs/FEDERATION_DEVELOPMENT.md).
 
 ## Working on model files and storage
 
 The rules the code that stores, moves, imports and deletes a model's files follows, and how its reviews run, are in
-[docs/STORAGE_DEVELOPMENT.md](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/STORAGE_DEVELOPMENT.md); a pull request that puts a new rule in force adds it there.
+[docs/STORAGE_DEVELOPMENT.md](https://github.com/Thingport/Thingport/blob/main/docs/STORAGE_DEVELOPMENT.md); a pull request that puts a new rule in force adds it there.
 
 ## Code style
 

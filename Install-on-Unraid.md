@@ -1,7 +1,7 @@
 <!-- Generated from docs/install/unraid/README.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/install/unraid/icon.png" alt="Thingport" width="96">
+<img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/install/unraid/icon.png" alt="Thingport" width="96">
 </div>
 
 # Running Thingport on Unraid
@@ -21,10 +21,10 @@ Plus**). It adds a **Compose** section to the Docker tab.
 ## 2. Create the stack
 
 1. Docker tab -> **Compose** -> **Add New Stack**, name it `thingport`.
-2. Open the stack's compose file and paste in [`docker-compose.yml`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/install/unraid/docker-compose.yml)
+2. Open the stack's compose file and paste in [`docker-compose.yml`](https://github.com/Thingport/Thingport/blob/main/docs/install/unraid/docker-compose.yml)
    from this folder (or point the plugin's "Import from URL" at the raw GitHub URL for
    that file, if it supports it).
-3. Copy [`.env.example`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/install/unraid/.env.example) into the stack's environment variables (Compose
+3. Copy [`.env.example`](https://github.com/Thingport/Thingport/blob/main/docs/install/unraid/.env.example) into the stack's environment variables (Compose
    Manager exposes an `.env` editor per stack) and fill in:
    - `AUTH_SECRET` -- any random string, e.g. `openssl rand -hex 32` from a terminal
    - `POSTGRES_PASSWORD` -- any password

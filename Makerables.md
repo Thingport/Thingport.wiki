@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/makerables.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/makerables.svg" alt="" width="36" height="36" align="absmiddle"> Makerables
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/makerables.svg" alt="" width="36" height="36" align="absmiddle"> Makerables
 
 Makera's project site at [makerables.com](https://www.makerables.com), where desktop CNC and 3D printing meet: every
 project is free, and each one carries its NC programs and CAM projects beside the model files they were cut from.

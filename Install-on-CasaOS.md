@@ -1,7 +1,7 @@
 <!-- Generated from docs/install/casaos/README.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/install/casaos/icon.png" alt="Thingport" width="96">
+<img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/install/casaos/icon.png" alt="Thingport" width="96">
 </div>
 
 # Running Thingport on CasaOS
@@ -17,8 +17,8 @@ either pasting the stack into that editor or running compose yourself over SSH.
 
 1. **App Store** -> **Install a customized app** (the "+" / custom install button, wording
    varies slightly by CasaOS version) -> switch to the **Docker Compose** / YAML editor.
-2. Paste in [`docker-compose.yml`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/install/casaos/docker-compose.yml) from this folder.
-3. Copy [`.env.example`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/install/casaos/.env.example) into the environment variables section and fill in:
+2. Paste in [`docker-compose.yml`](https://github.com/Thingport/Thingport/blob/main/docs/install/casaos/docker-compose.yml) from this folder.
+3. Copy [`.env.example`](https://github.com/Thingport/Thingport/blob/main/docs/install/casaos/.env.example) into the environment variables section and fill in:
    - `AUTH_SECRET` -- any random string, e.g. `openssl rand -hex 32` from a terminal
    - `POSTGRES_PASSWORD` -- any password
 4. Install/submit the form.
@@ -26,7 +26,7 @@ either pasting the stack into that editor or running compose yourself over SSH.
 ## Option B: Plain `docker compose` over SSH
 
 1. SSH into CasaOS and create a folder for the stack, e.g. under `/DATA/AppData/thingport`.
-2. Copy [`docker-compose.yml`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/install/casaos/docker-compose.yml) and [`.env.example`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/install/casaos/.env.example) into
+2. Copy [`docker-compose.yml`](https://github.com/Thingport/Thingport/blob/main/docs/install/casaos/docker-compose.yml) and [`.env.example`](https://github.com/Thingport/Thingport/blob/main/docs/install/casaos/.env.example) into
    it, renaming the latter to `.env` and filling in the same values listed in Option A.
 3. From inside that folder, run:
    ```bash

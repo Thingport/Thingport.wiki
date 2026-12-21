@@ -41,8 +41,8 @@ it. **Edit model** has three sections: **Details** wait for **Update**, while **
 and the supporting files) and **Pictures** save each change as you make it.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/58_supporting_file_viewer.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/58_supporting_file_viewer.png" alt="A model's README open in the supporting files viewer, the model's other files beside it" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/58_supporting_file_viewer.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/58_supporting_file_viewer.png" alt="A model's README open in the supporting files viewer, the model's other files beside it" width="100%">
 </picture>
 
 ## When a file is missing
@@ -105,8 +105,8 @@ room. Under it, **Customize** holds the script's own parameters, grouped as the 
 `<>` button shows the script itself.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/35_model_customize.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/35_model_customize.png" alt="The customizer: the model and its script's parameters on the left, the model they generated on the stage" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/35_model_customize.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/35_model_customize.png" alt="The customizer: the model and its script's parameters on the left, the model they generated on the stage" width="100%">
 </picture>
 
 What comes out can be downloaded as a 3MF or an STL, or saved back into your library as a model of its own.
@@ -129,6 +129,6 @@ A creator can choose not to share the script, and many don't. MakerWorld says wh
 imports, and is marked **Script not shared** so it's clear why there's nothing to customise rather than leaving it
 looking like a model that never had one — only its creator can change that.
 
-The [Script customizer](https://github.com/TautvydasDerzinskas/Thingport/tree/main/tools/openscad-customizer) tool does the same for a script that isn't a model's
+The [Script customizer](https://github.com/Thingport/Thingport/tree/main/tools/openscad-customizer) tool does the same for a script that isn't a model's
 — one opened from a file on your disk, say. An admin installs it from **Administration → Tools**, like any
 other tool.

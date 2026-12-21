@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/nexprint.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/nexprint.svg" alt="" width="36" height="36" align="absmiddle"> NexPrint
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/nexprint.svg" alt="" width="36" height="36" align="absmiddle"> NexPrint
 
 Elegoo's open model platform, launched in 2025, with print profiles and Elegoo Slicer and OrcaSlicer built in. Its
 details and collections, private ones included, need nothing; its files go only to a signed-in user.

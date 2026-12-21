@@ -106,7 +106,7 @@ G-code among them, are your slicer's, so a slicer that doesn't have your printer
 the file and says so; install the printer in your slicer. A printer whose slicer preset uses absolute extrusion can't
 print a project's prime tower: the slicer tells you when it slices.
 
-The [MakerWorld 3MF normalizer](https://github.com/TautvydasDerzinskas/Thingport/tree/main/tools/makerworld-3mf-normalizer) tool makes a converted copy too, of a model's
+The [MakerWorld 3MF normalizer](https://github.com/Thingport/Thingport/tree/main/tools/makerworld-3mf-normalizer) tool makes a converted copy too, of a model's
 3MF or one on your disk, to download, save as a new model or add to the model it came from. An admin installs it from
 **Administration → Tools**.
 

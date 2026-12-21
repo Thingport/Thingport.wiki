@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/makeronline.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/makeronline.svg" alt="" width="36" height="36" align="absmiddle"> MakerOnline
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/makeronline.svg" alt="" width="36" height="36" align="absmiddle"> MakerOnline
 
 Anycubic's model platform, with print profiles, designer contests and free and paid models. Its details and public
 collections need nothing, but its files are handed only to its own pages, so they always come through Thingport Grab.

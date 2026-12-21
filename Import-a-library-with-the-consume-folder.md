@@ -36,7 +36,7 @@ it. Use the same IDs that own the folder on the host. On Unraid that's usually `
 
 Open **Administration → Storage → Consume Folder**. If the volume is mounted, it says it's watching `/app/consume`.
 
-![Consume folder settings](https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/guides/images/consume-settings.png)
+![Consume folder settings](https://raw.githubusercontent.com/Thingport/Thingport/main/docs/guides/images/consume-settings.png)
 
 - **Import into the library of** chooses whose library the models go to. It starts as the first admin account. On a
   shared server, switch it to the person whose library you're importing, then switch it back.

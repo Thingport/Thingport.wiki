@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/meshy.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/meshy.svg" alt="" width="36" height="36" align="absmiddle"> Meshy
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/meshy.svg" alt="" width="36" height="36" align="absmiddle"> Meshy
 
 An AI 3D model generator at [meshy.ai](https://www.meshy.ai): it turns a prompt or a picture into a textured model,
 and its community shares the results as posts -- hundreds of thousands of them, the ones fit to print marked so.

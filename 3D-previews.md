@@ -45,8 +45,8 @@ soft shadows, so the pictures read as photos rather than screenshots. Each pictu
 added when you save: after the pictures the model has, or first when it has none.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/64_model_generate_pictures.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/64_model_generate_pictures.png" alt="Generate pictures in the Edit model dialog: a keychain rendered on white oak from the front, on a leather pad from the side and on a wool mat from the top" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/64_model_generate_pictures.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/64_model_generate_pictures.png" alt="Generate pictures in the Edit model dialog: a keychain rendered on white oak from the front, on a leather pad from the side and on a wool mat from the top" width="100%">
 </picture>
 
 [Studio](Studio)'s **Save to Thingport** can add them to a new model too, with **Add generated pictures**.

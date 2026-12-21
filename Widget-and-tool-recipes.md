@@ -2,7 +2,7 @@
 
 # Recipes
 
-Complete widgets and tools, each a folder under [`examples/`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/docs/developers/examples) in the layout a shared one has. Each is
+Complete widgets and tools, each a folder under [`examples/`](https://github.com/Thingport/Thingport/tree/main/docs/developers/examples) in the layout a shared one has. Each is
 type-checked against the SDK in CI, so they keep working as it changes. To try one, paste its parts into the editor as
 [your first widget](Your-first-widget) and [your first tool](Your-first-tool) describe, or hand the folder to an AI
 assistant and ask it to save it.
@@ -24,7 +24,7 @@ request as the signed-in user. When the panel is narrower than four grid columns
 
 <!-- sdk:example library-glance/widget.js -->
 
-[`library-glance/widget.js`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/library-glance/widget.js)
+[`library-glance/widget.js`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/library-glance/widget.js)
 
 ```js
 // @ts-check
@@ -76,7 +76,7 @@ export default function mount(thingport) {
 
 <!-- sdk:example library-glance/widget.html -->
 
-[`library-glance/widget.html`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/library-glance/widget.html)
+[`library-glance/widget.html`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/library-glance/widget.html)
 
 ```html
 <style>
@@ -117,7 +117,7 @@ export default function mount(thingport) {
 
 <!-- sdk:example library-glance/locales/en.json -->
 
-[`library-glance/locales/en.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/library-glance/locales/en.json)
+[`library-glance/locales/en.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/library-glance/locales/en.json)
 
 ```json
 {
@@ -133,7 +133,7 @@ export default function mount(thingport) {
 
 <!-- sdk:example library-glance/widget.json -->
 
-[`library-glance/widget.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/library-glance/widget.json)
+[`library-glance/widget.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/library-glance/widget.json)
 
 ```json
 {
@@ -161,7 +161,7 @@ metadata lists. Someone whose printer has another address adds that host under *
 
 <!-- sdk:example octoprint-progress/widget.js -->
 
-[`octoprint-progress/widget.js`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/octoprint-progress/widget.js)
+[`octoprint-progress/widget.js`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/octoprint-progress/widget.js)
 
 ```js
 // @ts-check
@@ -208,7 +208,7 @@ export default function mount(thingport) {
 
 <!-- sdk:example octoprint-progress/widget.html -->
 
-[`octoprint-progress/widget.html`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/octoprint-progress/widget.html)
+[`octoprint-progress/widget.html`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/octoprint-progress/widget.html)
 
 ```html
 <style>
@@ -262,7 +262,7 @@ export default function mount(thingport) {
 
 <!-- sdk:example octoprint-progress/locales/en.json -->
 
-[`octoprint-progress/locales/en.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/octoprint-progress/locales/en.json)
+[`octoprint-progress/locales/en.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/octoprint-progress/locales/en.json)
 
 ```json
 {
@@ -284,7 +284,7 @@ export default function mount(thingport) {
 
 <!-- sdk:example octoprint-progress/widget.json -->
 
-[`octoprint-progress/widget.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/octoprint-progress/widget.json)
+[`octoprint-progress/widget.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/octoprint-progress/widget.json)
 
 ```json
 {
@@ -335,7 +335,7 @@ at a time with `models.list()`, changes each model with `models.update()`, asks 
 
 <!-- sdk:example tag-helper/tool.js -->
 
-[`tag-helper/tool.js`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/tag-helper/tool.js)
+[`tag-helper/tool.js`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/tag-helper/tool.js)
 
 ```js
 // @ts-check
@@ -446,7 +446,7 @@ export default async function mount(thingport) {
 
 <!-- sdk:example tag-helper/tool.html -->
 
-[`tag-helper/tool.html`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/tag-helper/tool.html)
+[`tag-helper/tool.html`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/tag-helper/tool.html)
 
 ```html
 <style>
@@ -536,7 +536,7 @@ export default async function mount(thingport) {
 
 <!-- sdk:example tag-helper/locales/en.json -->
 
-[`tag-helper/locales/en.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/tag-helper/locales/en.json)
+[`tag-helper/locales/en.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/tag-helper/locales/en.json)
 
 ```json
 {
@@ -559,7 +559,7 @@ export default async function mount(thingport) {
 
 <!-- sdk:example tag-helper/tool.json -->
 
-[`tag-helper/tool.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/tag-helper/tool.json)
+[`tag-helper/tool.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/tag-helper/tool.json)
 
 ```json
 {
@@ -591,7 +591,7 @@ the **Cancel** button and when the window closes.
 
 <!-- sdk:example openscad-box/tool.js -->
 
-[`openscad-box/tool.js`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/openscad-box/tool.js)
+[`openscad-box/tool.js`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/openscad-box/tool.js)
 
 ```js
 // @ts-check
@@ -727,7 +727,7 @@ export default async function mount(thingport) {
 
 <!-- sdk:example openscad-box/tool.html -->
 
-[`openscad-box/tool.html`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/openscad-box/tool.html)
+[`openscad-box/tool.html`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/openscad-box/tool.html)
 
 ```html
 <style>
@@ -797,7 +797,7 @@ export default async function mount(thingport) {
 
 <!-- sdk:example openscad-box/locales/en.json -->
 
-[`openscad-box/locales/en.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/openscad-box/locales/en.json)
+[`openscad-box/locales/en.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/openscad-box/locales/en.json)
 
 ```json
 {
@@ -818,7 +818,7 @@ export default async function mount(thingport) {
 
 <!-- sdk:example openscad-box/tool.json -->
 
-[`openscad-box/tool.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/openscad-box/tool.json)
+[`openscad-box/tool.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/openscad-box/tool.json)
 
 ```json
 {
@@ -866,7 +866,7 @@ The editor's **Details** have no fields for `commands` and `modelPage`, so hand 
 
 <!-- sdk:example printed-it/tool.js -->
 
-[`printed-it/tool.js`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/printed-it/tool.js)
+[`printed-it/tool.js`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/printed-it/tool.js)
 
 ```js
 // @ts-check
@@ -1003,7 +1003,7 @@ export default async function mount(thingport) {
 
 <!-- sdk:example printed-it/tool.html -->
 
-[`printed-it/tool.html`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/printed-it/tool.html)
+[`printed-it/tool.html`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/printed-it/tool.html)
 
 ```html
 <style>
@@ -1083,7 +1083,7 @@ export default async function mount(thingport) {
 
 <!-- sdk:example printed-it/locales/en.json -->
 
-[`printed-it/locales/en.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/printed-it/locales/en.json)
+[`printed-it/locales/en.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/printed-it/locales/en.json)
 
 ```json
 {
@@ -1108,7 +1108,7 @@ export default async function mount(thingport) {
 
 <!-- sdk:example printed-it/tool.json -->
 
-[`printed-it/tool.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/printed-it/tool.json)
+[`printed-it/tool.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/printed-it/tool.json)
 
 ```json
 {

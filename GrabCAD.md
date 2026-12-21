@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/grabcad.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/grabcad.svg" alt="" width="36" height="36" align="absmiddle"> GrabCAD
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/grabcad.svg" alt="" width="36" height="36" align="absmiddle"> GrabCAD
 
 Stratasys's community of engineers, at [grabcad.com](https://grabcad.com): a free library of millions of CAD models,
 from single parts to whole machines, mostly shared as STEP files beside their CAD system's own. Its models, their file

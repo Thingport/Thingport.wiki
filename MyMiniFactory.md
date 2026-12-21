@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/myminifactory.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/myminifactory.svg" alt="" width="36" height="36" align="absmiddle"> MyMiniFactory
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/myminifactory.svg" alt="" width="36" height="36" align="absmiddle"> MyMiniFactory
 
 A curated marketplace of free and paid 3D printable files, best known for tabletop miniatures. Thingport reads it with
 an API key an admin sets once; each user's own sign-in adds the models they bought.

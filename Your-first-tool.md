@@ -36,7 +36,7 @@ Replace **HTML & CSS** with this. It's a form with four sizes and two buttons, s
 
 <!-- sdk:example first-tool/tool.html -->
 
-[`first-tool/tool.html`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/first-tool/tool.html)
+[`first-tool/tool.html`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/first-tool/tool.html)
 
 ```html
 <style>
@@ -129,7 +129,7 @@ Replace the **Script** with this:
 
 <!-- sdk:example first-tool/tool.js -->
 
-[`first-tool/tool.js`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/first-tool/tool.js)
+[`first-tool/tool.js`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/first-tool/tool.js)
 
 ```js
 // @ts-check
@@ -243,7 +243,7 @@ What it does:
 
 Nothing is returned for a cleanup: the tool starts no timers and adds no listeners outside its own window, whose
 content goes when it closes. The first two lines are for an editor of your own: put
-[`thingport.d.ts`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/thingport.d.ts) beside the script, point the `import()` at it, and your editor completes
+[`thingport.d.ts`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/thingport.d.ts) beside the script, point the `import()` at it, and your editor completes
 `thingport.` and flags what's wrong.
 
 ## 5. The labels
@@ -253,7 +253,7 @@ are filled in from what `t()` is given.
 
 <!-- sdk:example first-tool/locales/en.json -->
 
-[`first-tool/locales/en.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/first-tool/locales/en.json)
+[`first-tool/locales/en.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/first-tool/locales/en.json)
 
 ```json
 {
@@ -291,7 +291,7 @@ These are the files it's shared as, and its metadata is:
 
 <!-- sdk:example first-tool/tool.json -->
 
-[`first-tool/tool.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/first-tool/tool.json)
+[`first-tool/tool.json`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/first-tool/tool.json)
 
 ```json
 {

@@ -114,5 +114,5 @@
 **Links**
 
 - [Website](https://thingport.net/)
-- [Releases](https://github.com/TautvydasDerzinskas/Thingport/releases)
-- [Issues](https://github.com/TautvydasDerzinskas/Thingport/issues)
+- [Releases](https://github.com/Thingport/Thingport/releases)
+- [Issues](https://github.com/Thingport/Thingport/issues)

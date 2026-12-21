@@ -61,8 +61,8 @@ and can be deleted, restored from its site when it's missing, or have its entry 
 theirs goes. Free up space's supporting files dry run has **Show these files** to list what it would delete.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/65_admin_storage_browser.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/65_admin_storage_browser.png" alt="Browse files: the storage folder tree with each folder's size, and the biggest folders listed beside it, each split by kind" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/65_admin_storage_browser.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/65_admin_storage_browser.png" alt="Browse files: the storage folder tree with each folder's size, and the biggest folders listed beside it, each split by kind" width="100%">
 </picture>
 
 ## Disk space

@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/eufymake.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/eufymake.svg" alt="" width="36" height="36" align="absmiddle"> eufyMake
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/eufymake.svg" alt="" width="36" height="36" align="absmiddle"> eufyMake
 
 eufyMake's (Anker's) Make it Real, at [makeitreal.eufymake.com](https://makeitreal.eufymake.com): community models
 sorted into its own categories. Its models and their files need nothing; only your likes and publishing need your

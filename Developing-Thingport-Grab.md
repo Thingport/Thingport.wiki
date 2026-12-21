@@ -80,7 +80,7 @@ imports; where a page's CSP blocks that worker, it runs on the page's main threa
 `public/printers/` is the backend's printer catalogue cut down to what a copy for a printer needs, written by `npm run
 printers:sync` at the repository's root from `backend/assets/printers/`: never edit it here. `src/printers/catalogue.ts`
 reads it: the popup lists printers from its index, and a copy for a printer takes its recipe from the adapter's
-`printerRecipe`, as the server does; [docs/PRINTERS_DEVELOPMENT.md](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/PRINTERS_DEVELOPMENT.md#grabs-copy) says
+`printerRecipe`, as the server does; [docs/PRINTERS_DEVELOPMENT.md](https://github.com/Thingport/Thingport/blob/main/docs/PRINTERS_DEVELOPMENT.md#grabs-copy) says
 what's in it. Grab draws printers (`src/shared/printerArt.ts`) rather than carry their pictures, and the slicers' marks
 are the web app's, from `src/adapter/slicers/marks.generated.ts`.
 
@@ -90,7 +90,7 @@ the browser's color scheme.
 
 ### Adding a provider site
 
-The checklist for a whole provider is in [docs/PROVIDER_DEVELOPMENT.md](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md#adding-a-provider). Grab's
+The checklist for a whole provider is in [docs/PROVIDER_DEVELOPMENT.md](https://github.com/Thingport/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md#adding-a-provider). Grab's
 part:
 
 - Its manifest's `extension` entry (`providers/<id>/manifest.ts`) says how Grab reaches its site. Make it
@@ -335,7 +335,7 @@ tag and changelog included, is already done at that point and isn't repeated.)
 
 Edge wants complete certification notes (under 2,000 characters) with every submission, and may fail
 one that only points at an earlier one. The job sends
-[scripts/edge-certification-notes.txt](https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/scripts/edge-certification-notes.txt) with the version and
+[scripts/edge-certification-notes.txt](https://github.com/Thingport/Thingport/blob/main/extension/scripts/edge-certification-notes.txt) with the version and
 the release link filled in; edit that file when testing steps or permissions change. The script
 refuses to upload if the filled-in notes are too long.
 

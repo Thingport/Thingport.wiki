@@ -19,9 +19,9 @@ It can also give Thingiverse a [dark theme and hide its ads](#thingiverse-dark-m
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://chromewebstore.google.com/detail/nmblahmglpbplmfcggghdgohohlaeiee"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/browsers/chrome.svg" alt="" width="48" height="48"><br><b>Get it from the Chrome Web Store</b></a><br><sub>Chrome, Brave, Vivaldi and Opera</sub></td>
-    <td width="33%" align="center"><a href="https://addons.mozilla.org/firefox/addon/thingport-grab/"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/browsers/firefox.svg" alt="" width="48" height="48"><br><b>Get it from Firefox Add-ons</b></a><br><sub>Firefox</sub></td>
-    <td width="33%" align="center"><a href="https://microsoftedge.microsoft.com/addons/detail/kahfidpmojfocohinlmglnfoaimocbol"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/browsers/edge.svg" alt="" width="48" height="48"><br><b>Get it from Microsoft Edge Add-ons</b></a><br><sub>Microsoft Edge</sub></td>
+    <td width="33%" align="center"><a href="https://chromewebstore.google.com/detail/nmblahmglpbplmfcggghdgohohlaeiee"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/logos/browsers/chrome.svg" alt="" width="48" height="48"><br><b>Get it from the Chrome Web Store</b></a><br><sub>Chrome, Brave, Vivaldi and Opera</sub></td>
+    <td width="33%" align="center"><a href="https://addons.mozilla.org/firefox/addon/thingport-grab/"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/logos/browsers/firefox.svg" alt="" width="48" height="48"><br><b>Get it from Firefox Add-ons</b></a><br><sub>Firefox</sub></td>
+    <td width="33%" align="center"><a href="https://microsoftedge.microsoft.com/addons/detail/kahfidpmojfocohinlmglnfoaimocbol"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/logos/browsers/edge.svg" alt="" width="48" height="48"><br><b>Get it from Microsoft Edge Add-ons</b></a><br><sub>Microsoft Edge</sub></td>
   </tr>
 </table>
 
@@ -33,41 +33,41 @@ it stores and sends.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/panel-printables.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/panel-printables-dark.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/panel-printables.jpg" alt="Import panel on a Printables model page, with the model's picture and name" width="100%"></picture></a><br><sub><b>Printables</b> -- import panel on a model page</sub></td>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/imported-printables.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/imported-printables.jpg" alt="Import finished, with an Open in Thingport button"></a><br><sub><b>Imported</b> -- with a link straight to the model in Thingport</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/panel-printables.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/panel-printables-dark.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/panel-printables.jpg" alt="Import panel on a Printables model page, with the model's picture and name" width="100%"></picture></a><br><sub><b>Printables</b> -- import panel on a model page</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/imported-printables.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/imported-printables.jpg" alt="Import finished, with an Open in Thingport button"></a><br><sub><b>Imported</b> -- with a link straight to the model in Thingport</sub></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/panel-makerworld.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/panel-makerworld-dark.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/panel-makerworld.jpg" alt="Import panel on a MakerWorld model page" width="100%"></picture></a><br><sub><b>MakerWorld</b> -- import panel on a model page</sub></td>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/panel-thingiverse.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/panel-thingiverse.jpg" alt="Import panel on a Thingiverse thing page, making a new collection as its name is typed"></a><br><sub><b>Thingiverse</b> -- import panel, filing into a new collection</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/panel-makerworld.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/panel-makerworld-dark.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/panel-makerworld.jpg" alt="Import panel on a MakerWorld model page" width="100%"></picture></a><br><sub><b>MakerWorld</b> -- import panel on a model page</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/panel-thingiverse.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/panel-thingiverse.jpg" alt="Import panel on a Thingiverse thing page, making a new collection as its name is typed"></a><br><sub><b>Thingiverse</b> -- import panel, filing into a new collection</sub></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/collection-printables.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/collection-printables-dark.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/collection-printables.jpg" alt="Import panel on a Printables collection, listing its models" width="100%"></picture></a><br><sub><b>Printables collection</b> -- pick which models to import</sub></td>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/collection-makerworld.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/collection-makerworld-dark.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/collection-makerworld.jpg" alt="Guided import of a MakerWorld collection, waiting 30 seconds between models" width="100%"></picture></a><br><sub><b>MakerWorld collection</b> -- guided import, paced between models</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/collection-printables.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/collection-printables-dark.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/collection-printables.jpg" alt="Import panel on a Printables collection, listing its models" width="100%"></picture></a><br><sub><b>Printables collection</b> -- pick which models to import</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/collection-makerworld.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/collection-makerworld-dark.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/collection-makerworld.jpg" alt="Guided import of a MakerWorld collection, waiting 30 seconds between models" width="100%"></picture></a><br><sub><b>MakerWorld collection</b> -- guided import, paced between models</sub></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/panel-myminifactory.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/panel-myminifactory.jpg" alt="Import panel on a MyMiniFactory object page"></a><br><sub><b>MyMiniFactory</b> -- import panel on a free model's page</sub></td>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/collection-myminifactory.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/collection-myminifactory.jpg" alt="Import panel on a MyMiniFactory collection, with sync ticked"></a><br><sub><b>MyMiniFactory collection</b> -- pick models, keep it in sync</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/panel-myminifactory.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/panel-myminifactory.jpg" alt="Import panel on a MyMiniFactory object page"></a><br><sub><b>MyMiniFactory</b> -- import panel on a free model's page</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/collection-myminifactory.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/collection-myminifactory.jpg" alt="Import panel on a MyMiniFactory collection, with sync ticked"></a><br><sub><b>MyMiniFactory collection</b> -- pick models, keep it in sync</sub></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/panel-crealitycloud.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/panel-crealitycloud-dark.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/panel-crealitycloud.jpg" alt="Import panel on a Creality Cloud model page" width="100%"></picture></a><br><sub><b>Creality Cloud</b> -- import panel on a model page</sub></td>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/setup-dialog-makerworld.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/setup-dialog-makerworld.jpg" alt="Setup dialog opened from the grayed-out icon"></a><br><sub><b>Not set up yet</b> -- the grayed-out icon's setup dialog</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/panel-crealitycloud.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/panel-crealitycloud-dark.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/panel-crealitycloud.jpg" alt="Import panel on a Creality Cloud model page" width="100%"></picture></a><br><sub><b>Creality Cloud</b> -- import panel on a model page</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/setup-dialog-makerworld.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/setup-dialog-makerworld.jpg" alt="Setup dialog opened from the grayed-out icon"></a><br><sub><b>Not set up yet</b> -- the grayed-out icon's setup dialog</sub></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/adapted-makerworld.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/adapted-makerworld-dark.jpg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/adapted-makerworld.jpg" alt="Download adapted under MakerWorld's Open in Bambu Studio, its menu offering a copy for a Bambu Lab P1S in OrcaSlicer and one for PrusaSlicer" width="100%"></picture></a><br><sub><b>Download adapted</b> -- beside the site's own button, a copy for each slicer and printer</sub></td>
-    <td width="50%"><a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/extension/docs/screenshots/popup-adapt.png"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/popup-adapt-dark.png"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/popup-adapt.png" alt="Adapt 3MFs settings: the slicers and printer from Thingport, and where the button goes" width="100%"></picture></a><br><sub><b>Adapt 3MFs</b> -- the slicers and printers its copies are made for</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/adapted-makerworld.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/adapted-makerworld-dark.jpg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/adapted-makerworld.jpg" alt="Download adapted under MakerWorld's Open in Bambu Studio, its menu offering a copy for a Bambu Lab P1S in OrcaSlicer and one for PrusaSlicer" width="100%"></picture></a><br><sub><b>Download adapted</b> -- beside the site's own button, a copy for each slicer and printer</sub></td>
+    <td width="50%"><a href="https://github.com/Thingport/Thingport/blob/main/extension/docs/screenshots/popup-adapt.png"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/popup-adapt-dark.png"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/popup-adapt.png" alt="Adapt 3MFs settings: the slicers and printer from Thingport, and where the button goes" width="100%"></picture></a><br><sub><b>Adapt 3MFs</b> -- the slicers and printers its copies are made for</sub></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/popup-setup-dark.png"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/popup-setup.png" alt="Popup before setup, leading with Pair with Thingport" width="300"></picture><br><sub><b>Popup</b> -- before setup</sub></td>
-    <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/popup-connected-dark.png"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/popup-connected.png" alt="Popup when connected, with the sites Grab runs on as tiles" width="300"></picture><br><sub><b>Popup</b> -- connected, with the sites it runs on</sub></td>
+    <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/popup-setup-dark.png"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/popup-setup.png" alt="Popup before setup, leading with Pair with Thingport" width="300"></picture><br><sub><b>Popup</b> -- before setup</sub></td>
+    <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/popup-connected-dark.png"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/popup-connected.png" alt="Popup when connected, with the sites Grab runs on as tiles" width="300"></picture><br><sub><b>Popup</b> -- connected, with the sites it runs on</sub></td>
   </tr>
 </table>
 
 ## Install
 
-### <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/browsers/chrome.svg" alt="" width="24" height="24" align="absmiddle">Chrome / other Chromium browsers
+### <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/logos/browsers/chrome.svg" alt="" width="24" height="24" align="absmiddle">Chrome / other Chromium browsers
 
 Install **[Thingport Grab from the Chrome Web Store](https://chromewebstore.google.com/detail/nmblahmglpbplmfcggghdgohohlaeiee)**
 -- click **Add to Chrome**, then click the new Thingport icon in your toolbar (it may be under the
@@ -81,7 +81,7 @@ keeps it up to date from then on. Other Chromium browsers that install from the 
 Only needed if you can't use the store, e.g. to get a release before the store's review lets it through:
 
 1. Download `thingport-grab-chrome.zip` from the
-   [`extension-latest` release](https://github.com/TautvydasDerzinskas/Thingport/releases/tag/extension-latest)
+   [`extension-latest` release](https://github.com/Thingport/Thingport/releases/tag/extension-latest)
    and unzip it somewhere permanent (the browser loads the extension from that folder every time it
    starts, so don't delete it).
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
@@ -90,7 +90,7 @@ Only needed if you can't use the store, e.g. to get a release before the store's
 A hand-installed copy doesn't update itself -- repeat these steps for a newer version.
 </details>
 
-### <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/browsers/firefox.svg" alt="" width="24" height="24" align="absmiddle">Firefox
+### <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/logos/browsers/firefox.svg" alt="" width="24" height="24" align="absmiddle">Firefox
 
 Install **[Thingport Grab from Firefox Add-ons](https://addons.mozilla.org/firefox/addon/thingport-grab/)**
 -- click **Add to Firefox**, then click the new Thingport icon in your toolbar (it may be under the
@@ -107,13 +107,13 @@ channel) with every release (see [Releases](Developing-Thingport-Grab#releases-c
 guide):
 
 1. Download `thingport-grab-firefox.xpi` from the
-   [`extension-latest` release](https://github.com/TautvydasDerzinskas/Thingport/releases/tag/extension-latest).
+   [`extension-latest` release](https://github.com/Thingport/Thingport/releases/tag/extension-latest).
 2. Open it directly (double-click, or `File > Open File` in Firefox) -- or drag it onto a Firefox
    window -- and confirm the install prompt.
 
 </details>
 
-### <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/logos/browsers/edge.svg" alt="" width="24" height="24" align="absmiddle">Microsoft Edge
+### <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/logos/browsers/edge.svg" alt="" width="24" height="24" align="absmiddle">Microsoft Edge
 
 Install **[Thingport Grab from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kahfidpmojfocohinlmglnfoaimocbol)**
 -- click **Get**, then click the new Thingport icon in your toolbar (it may be under the
@@ -126,7 +126,7 @@ keeps it up to date from then on.
 Only needed if you can't use the store, e.g. to get a release before the store's review lets it through:
 
 1. Download `thingport-grab-edge.zip` from the
-   [`extension-latest` release](https://github.com/TautvydasDerzinskas/Thingport/releases/tag/extension-latest)
+   [`extension-latest` release](https://github.com/Thingport/Thingport/releases/tag/extension-latest)
    and unzip it somewhere permanent (Edge loads the extension from that folder every time it
    starts, so don't delete it).
 2. Open `edge://extensions` and turn on **Developer mode** (in the left sidebar).

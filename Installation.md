@@ -3,9 +3,9 @@
 ## Installation
 
 <p align="center">
-  <a href="Install-on-Unraid"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-unraid-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-unraid-light.webp" width="263" alt="Install on Unraid"></picture></a>
-  <a href="Install-on-TrueNAS-SCALE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-truenas-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-truenas-light.webp" width="263" alt="Install on TrueNAS SCALE"></picture></a>
-  <a href="Install-on-CasaOS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-casaos-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/install-casaos-light.webp" width="263" alt="Install on CasaOS"></picture></a>
+  <a href="Install-on-Unraid"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/install-unraid-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/install-unraid-light.webp" width="263" alt="Install on Unraid"></picture></a>
+  <a href="Install-on-TrueNAS-SCALE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/install-truenas-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/install-truenas-light.webp" width="263" alt="Install on TrueNAS SCALE"></picture></a>
+  <a href="Install-on-CasaOS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/install-casaos-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/install-casaos-light.webp" width="263" alt="Install on CasaOS"></picture></a>
 </p>
 
 These guides, and the one for Docker Compose below, are also on the **[Thingport website](https://thingport.net/docs/)**.
@@ -167,13 +167,13 @@ it's fixed, and each problem says how. It's also the first place to look wheneve
 >
 > Edit `.env` there and run `docker compose up -d` again to change settings. Pick the folder and port up front with
 > `curl -fsSL https://thingport.net/install.sh | WEB_PORT=8080 sh -s -- ~/thingport`. The script is
-> [install.sh](https://github.com/TautvydasDerzinskas/Thingport/blob/main/install.sh) in this repo.
+> [install.sh](https://github.com/Thingport/Thingport/blob/main/install.sh) in this repo.
 
 <details>
 <summary>Building from source instead</summary>
 
 ```bash
-git clone https://github.com/TautvydasDerzinskas/Thingport.git
+git clone https://github.com/Thingport/Thingport.git
 cd Thingport
 cp .env.example .env
 docker compose up -d

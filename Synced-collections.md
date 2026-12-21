@@ -10,8 +10,8 @@ Thingport imports from can be synced except OwlCAD, which has no collections or 
 [what each one syncs](#what-each-site-syncs) is below.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/collection-sync-dark.gif">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/collection-sync-light.gif" alt="Models flowing from a MakerWorld, Printables or Thingiverse collection, through Thingport, into a synced collection">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/collection-sync-dark.gif">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/collection-sync-light.gif" alt="Models flowing from a MakerWorld, Printables or Thingiverse collection, through Thingport, into a synced collection">
 </picture>
 
 ## Why sync a collection
@@ -132,8 +132,8 @@ browser, which every Printables sync needs for the files.
 4. Pick the models to import now and click **Import selected** (**Start import** on MakerWorld).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/collection-printables-dark.jpg">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/extension/docs/screenshots/collection-printables.jpg" alt="Thingport Grab on a Printables collection, with Keep this collection in sync ticked" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/collection-printables-dark.jpg">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/extension/docs/screenshots/collection-printables.jpg" alt="Thingport Grab on a Printables collection, with Keep this collection in sync ticked" width="100%">
 </picture>
 
 The models already in the collection are imported now, as with any collection import. The ones you leave unticked stay
@@ -151,16 +151,16 @@ sources their logos overlap; with more, a ring in the sites' colours shows how m
 **!** when an admin has turned off the site of one of them, and into a red stop sign when all of them are off.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/09_collections.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/09_collections.png" alt="The Collections page, with synced collections marked by their provider's logo" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/09_collections.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/09_collections.png" alt="The Collections page, with synced collections marked by their provider's logo" width="100%">
 </picture>
 
 Open the collection and click the same logos above its models, or choose **⋮ → Sync configuration**, to see how it's
 linked:
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/36_collection_sync.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/36_collection_sync.png" alt="A synced collection's sync configuration" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/36_collection_sync.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/36_collection_sync.png" alt="A synced collection's sync configuration" width="100%">
 </picture>
 
 - **Each source** has a section of its own, named after the provider's list. It shows the chain from that list to

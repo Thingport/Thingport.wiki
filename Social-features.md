@@ -8,8 +8,8 @@ show them on, and chats to talk about them. With [connected instances](Connected
 people on partner instances too: a shared collection only the people picked there, through their own instance.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/42_explore.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/42_explore.png" alt="Explore, with the people who share, the newest models they've shared, recently updated collections and the models copied most" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/42_explore.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/42_explore.png" alt="Explore, with the people who share, the newest models they've shared, recently updated collections and the models copied most" width="100%">
 </picture>
 
 Social features are off by default. An admin turns them on under **Administration → Social → Social features**, and
@@ -18,8 +18,8 @@ chats with the switch under them. Until then, every library is private and nothi
 ## Share what you choose
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/52_collection_sharing.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/52_collection_sharing.png" alt="A collection's form with Shared picked, and the three people it's shared with" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/52_collection_sharing.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/52_collection_sharing.png" alt="A collection's form with Shared picked, and the three people it's shared with" width="100%">
 </picture>
 
 - **A collection can be shared or public.** Its form offers **Private**, **Shared** or **Public**, and new
@@ -71,8 +71,8 @@ the bio, up to five links and a cover, and click your avatar to design one or up
 [profile and activity](Profile-and-activity#your-profile).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/33_my_models.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/33_my_models.png" alt="A profile: cover, avatar, bio and links above the models its owner shares" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/33_my_models.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/33_my_models.png" alt="A profile: cover, avatar, bio and links above the models its owner shares" width="100%">
 </picture>
 
 While connected instances are on, a profile also shows its **handle**, `username@this-instance`: what people on other
@@ -94,8 +94,8 @@ With chats on, **Chats** is in everyone's sidebar, with a count of unread messag
 it.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/46_chat_partner.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/46_chat_partner.png" alt="A chat room with people from this instance and a connected one, a model sent in a message" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/46_chat_partner.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/46_chat_partner.png" alt="A chat room with people from this instance and a connected one, a model sent in a message" width="100%">
 </picture>
 
 - **Direct messages**: find someone by any part of their name, or by their whole email, which is never shown, and write

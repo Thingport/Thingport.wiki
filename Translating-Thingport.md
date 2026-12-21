@@ -3,7 +3,7 @@
 # Translating Thingport
 
 Thingport's interface is translated with one JSON file per language in
-[frontend/src/i18n/locales/](https://github.com/TautvydasDerzinskas/Thingport/tree/main/frontend/src/i18n/locales/). Add a file and the language appears in
+[frontend/src/i18n/locales/](https://github.com/Thingport/Thingport/tree/main/frontend/src/i18n/locales/). Add a file and the language appears in
 **Configuration → Appearance** and in the <kbd>!language</kbd> search command, named in its own language. There's
 nothing to register or wire up.
 
@@ -15,7 +15,7 @@ expected, not extra. Every pull request is checked for that.
 
 ## Add a language
 
-1. Copy [`en.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/i18n/locales/en.json) to a file named after the language's
+1. Copy [`en.json`](https://github.com/Thingport/Thingport/blob/main/frontend/src/i18n/locales/en.json) to a file named after the language's
    [code](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes): `es.json` for Spanish, `fr.json` for French.
    Add a region only for a regional variant that differs enough to need its own file, as in `pt-BR.json`.
 2. Translate the values, the text on the right of each `:`. Leave the keys on the left as they are.
@@ -68,8 +68,8 @@ language for what's still to translate.
 
 ## Tools and shared widgets
 
-The [tools](Tools) in [`tools/`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/tools) and the shared dashboard widgets in
-[`community-widgets/`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/community-widgets) carry their own words, one file per language in each one's `locales`
+The [tools](Tools) in [`tools/`](https://github.com/Thingport/Thingport/tree/main/tools) and the shared dashboard widgets in
+[`community-widgets/`](https://github.com/Thingport/Thingport/tree/main/community-widgets) carry their own words, one file per language in each one's `locales`
 folder. To translate one, copy its `locales/en.json` to your language's code, translate the values, and add the code to
 `locales` in its metadata: a widget's `widget.json`, or a tool's `tool.json` and the `source/tool.base.json` it's built
 from, the same in both. Their placeholders take single braces, such as `{n}`. A word that goes with a number has a key
@@ -78,7 +78,7 @@ uses, as above. One without your language shows English.
 
 ## Thingport Grab
 
-The browser extension's words are in [`extension/src/shared/locales/`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/extension/src/shared/locales), one file per
+The browser extension's words are in [`extension/src/shared/locales/`](https://github.com/Thingport/Thingport/tree/main/extension/src/shared/locales), one file per
 language with the same keys as `en.json`. Its placeholders take single braces, such as `{site}`, and it doesn't pick
 plural forms itself: a number mostly goes in as a label, as in `"Printers: {count}"`, and where the code chooses
 between a key's `_one` and `_other` variants, such as `missingProfilesHint_one`, translate both. A language that isn't

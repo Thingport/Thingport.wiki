@@ -6,8 +6,8 @@ Find out whether a model will print before you spend an hour slicing it. Thingpo
 STEP and glTF files for the problems that spoil prints, and tells you what it found and how serious it is.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/08_model_print_quality.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/08_model_print_quality.png" alt="The Print quality report on a model, listing holes in the surface and non-manifold edges" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/08_model_print_quality.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/08_model_print_quality.png" alt="The Print quality report on a model, listing holes in the surface and non-manifold edges" width="100%">
 </picture>
 
 ## How it works

@@ -10,7 +10,7 @@ Single sign-on is optional and sits next to email and password, which are enable
 email and password in **Administration → Auth → Sign-in Methods** to require OIDC. With no provider added, the sign-in
 page, registration and profile look exactly as they always have.
 
-![The sign-in page with a Continue with Authentik button under the password form](https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/25_sign_in_sso.png)
+![The sign-in page with a Continue with Authentik button under the password form](https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/25_sign_in_sso.png)
 
 ## Before you start
 
@@ -19,8 +19,8 @@ Thingport has to know the address people open it at, so the provider knows where
 On the first run it's taken from `PUBLIC_URL` in `.env`; after that it's managed on that page.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/22_admin_auth.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/22_admin_auth.png" alt="Administration, Auth page: Public URL, Registrations, and Sign-in Methods below them" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/22_admin_auth.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/22_admin_auth.png" alt="Administration, Auth page: Public URL, Registrations, and Sign-in Methods below them" width="100%">
 </picture>
 
 ## Add a provider
@@ -42,7 +42,7 @@ On the first run it's taken from `PUBLIC_URL` in `.env`; after that it's managed
    shows everything the provider sent, which helps when something's off.
 7. Once the test works, switch the provider on to show its button on the sign-in page.
 
-![Adding an OIDC provider](https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/24_oidc_provider_dialog.png)
+![Adding an OIDC provider](https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/24_oidc_provider_dialog.png)
 
 ## Require OIDC
 
@@ -104,7 +104,7 @@ Someone whose account was created through single sign-on has no password. While 
 can set one from the same place, to also sign in with their email. [Thingport Grab](Thingport-Grab-browser-extension) needs no password either way: it pairs by
 opening Thingport in a tab, where you approve the browser while signed in -- however you signed in.
 
-![A profile with a connected sign-in provider](https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/26_profile_sign_in.png)
+![A profile with a connected sign-in provider](https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/26_profile_sign_in.png)
 
 ## Hiding or removing a provider
 

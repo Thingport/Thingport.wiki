@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/snapmaker-space.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/snapmaker-space.svg" alt="" width="36" height="36" align="absmiddle"> Snapmaker Space
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/snapmaker-space.svg" alt="" width="36" height="36" align="absmiddle"> Snapmaker Space
 
 Snapmaker's model platform, built around its U1 printer, with print profiles tuned for multi-colour prints, and at
 [space.snapmaker.cn](https://space.snapmaker.cn) in China. Its files go only to signed-in users, so every import runs as

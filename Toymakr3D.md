@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/toymakr3d.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/toymakr3d.svg" alt="" width="36" height="36" align="absmiddle"> Toymakr3D
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/toymakr3d.svg" alt="" width="36" height="36" align="absmiddle"> Toymakr3D
 
 One designer's site of articulated robot and mecha models at [toymakr3d.com](https://www.toymakr3d.com) --
 Transformers, Megazords, Gundams and the like, most of them free, the rest sold. Its model pages are anyone's to

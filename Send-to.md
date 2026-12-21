@@ -7,8 +7,8 @@ PrusaLink, Home Assistant, n8n, Node-RED, or a link or request of your own. Set 
 to**, from the user menu. Each person has their own.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/59_configuration_send_to.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/59_configuration_send_to.png" alt="Configuration, Send to: an OctoPrint, a Klipper printer and two webhooks, each a button on the model's page or in its menu" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/59_configuration_send_to.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/59_configuration_send_to.png" alt="Configuration, Send to: an OctoPrint, a Klipper printer and two webhooks, each a button on the model's page or in its menu" width="100%">
 </picture>
 
 Each destination shows either as **its own button** under the model's Open button, or **in the menu** beside it, under

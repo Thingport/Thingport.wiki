@@ -6,8 +6,8 @@ Share a model from your library without leaving Thingport. Pick **Publish to…*
 or its card, choose the site, and a short wizard sends its details, pictures and files.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/63_model_publish.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/63_model_publish.png" alt="Publish to several sites: MakerWorld, Printables, Thingiverse and Creality Cloud ticked among the ten, the model's title, description, tags and licence entered once" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/63_model_publish.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/63_model_publish.png" alt="Publish to several sites: MakerWorld, Printables, Thingiverse and Creality Cloud ticked among the ten, the model's title, description, tags and licence entered once" width="100%">
 </picture>
 
 ## What you need

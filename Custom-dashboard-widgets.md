@@ -9,7 +9,7 @@ any other panel: you move it, resize it, put it in tabs, add it more than once a
 Open them from **Edit → Add panel → Manage custom widgets**, or **Customize dashboard → Custom widgets**:
 
 - **Mine**: the widgets you've written or installed. **New widget** opens the editor with a working example to start from.
-- **Community**: widgets shared in the [Thingport repository](https://github.com/TautvydasDerzinskas/Thingport/tree/main/community-widgets), ready to install.
+- **Community**: widgets shared in the [Thingport repository](https://github.com/Thingport/Thingport/tree/main/community-widgets), ready to install.
 - **Build & share**: how to have an AI write one, and how to publish yours.
 
 A widget is yours alone: other users on the same Thingport don't see it unless they install it too.
@@ -140,14 +140,14 @@ the script rather than watched. At most 128 KB a language and 1 MB in all.
 1. Under **Mine**, open your widget's ⋮ menu and choose **Download for publishing**. You get a zip with its
    `widget.json`, `widget.js`, `widget.html` (if it has one), its `locales/<code>.json` files and a `README.md` to
    fill in.
-2. Fork the [Thingport repository](https://github.com/TautvydasDerzinskas/Thingport) and unzip it into
+2. Fork the [Thingport repository](https://github.com/Thingport/Thingport) and unzip it into
    `community-widgets/<slug>/`.
 3. Add a `screenshots/` folder with a picture or two of it on a dashboard, and list them under `screenshots` in
    `widget.json` as `{ "file", "caption" }`: they're what someone looks through under **Community** before
    installing it.
 4. Add `<slug>` to `community-widgets/index.json`, and say in the README what it does and which services it calls.
 5. Open a pull request. A check validates the widget, and a maintainer reads its code before merging; the
-   [community widgets README](https://github.com/TautvydasDerzinskas/Thingport/blob/main/community-widgets/README.md) says what they look for.
+   [community widgets README](https://github.com/Thingport/Thingport/blob/main/community-widgets/README.md) says what they look for.
 
 Once merged, it shows up under **Community** on every Thingport instance. Raise its `version` when you change it, and
 users who installed it are offered the update.

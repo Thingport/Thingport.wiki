@@ -12,8 +12,8 @@ network. A cloud API such as OpenAI, OpenRouter or Google Gemini works too, and 
 own API.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/20_admin_ai.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/20_admin_ai.png" alt="Administration, AI page with a model and both features switched on" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/20_admin_ai.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/20_admin_ai.png" alt="Administration, AI page with a model and both features switched on" width="100%">
 </picture>
 
 ## AI categorization
@@ -39,7 +39,7 @@ It runs at three moments:
 
 A category you picked yourself is left alone unless you include **Manual** in a run, or confirm it on one model.
 
-![Pending AI category suggestions, ready to accept or reject](https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/22_ai_suggestions.png)
+![Pending AI category suggestions, ready to accept or reject](https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/22_ai_suggestions.png)
 
 ## Improved descriptions
 
@@ -62,8 +62,8 @@ It runs on import when **Improve descriptions for every new import** is on, on o
 models with nothing new since their last check.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/39_ai_description_compare.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/39_ai_description_compare.png" alt="A description the AI rewrote, shown beside the original with a Revert button" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/39_ai_description_compare.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/39_ai_description_compare.png" alt="A description the AI rewrote, shown beside the original with a Revert button" width="100%">
 </picture>
 
 ## Set up an AI model
@@ -72,8 +72,8 @@ Admins add models under **Administration → AI → Models → Add AI model**. P
 for Ollama, LM Studio, OpenAI and the rest, or **Claude** for Anthropic's models.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/37_ai_model.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/37_ai_model.png" alt="The AI model dialog: API base URL, model name, API key, request timeout, concurrent requests and reasoning effort" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/37_ai_model.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/37_ai_model.png" alt="The AI model dialog: API base URL, model name, API key, request timeout, concurrent requests and reasoning effort" width="100%">
 </picture>
 
 - **API base URL**: where the provider's OpenAI-compatible API is. `/v1` is added when the URL has no path.
@@ -153,8 +153,8 @@ for its settings: which AI it uses, its mode, whether it runs on import, and whe
 tab starts a run over your library and lists what's waiting for review.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/38_ai_categorization.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/38_ai_categorization.png" alt="AI Categorization settings: which AI, the mode, categorizing new imports and sending the first preview image" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/38_ai_categorization.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/38_ai_categorization.png" alt="AI Categorization settings: which AI, the mode, categorizing new imports and sending the first preview image" width="100%">
 </picture>
 
 Once a feature is on, it's there for everyone on this Thingport instance, and each person's runs and suggestions cover

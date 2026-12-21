@@ -10,7 +10,7 @@ SolidWorks and the like) makes a model on its own; a ZIP or TAR is opened on the
 picture or a document goes with a model: picked on its own, it's named in a toast as not added. An upload can be up to 512 MB by default
 ([size limit](#size-limit)).
 
-![What Add opens, with Import, Upload files, Upload folder and the import queue](https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/guides/images/add-menu.png)
+![What Add opens, with Import, Upload files, Upload folder and the import queue](https://raw.githubusercontent.com/Thingport/Thingport/main/docs/guides/images/add-menu.png)
 
 ## Upload one file
 
@@ -40,7 +40,7 @@ To put new models straight into an existing folder, open that folder on the **Mo
 Select several files in the picker. When only one of them can make a model, such as an STL with its PDF and a photo,
 they go straight in as one model. When two or more could each be a model, Thingport asks how to import them:
 
-![The Import as dialog: the files, ticked, a choice of One model or Per file, and what it makes](https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/guides/images/import-as.png)
+![The Import as dialog: the files, ticked, a choice of One model or Per file, and what it makes](https://raw.githubusercontent.com/Thingport/Thingport/main/docs/guides/images/import-as.png)
 
 - **One model** puts them all in a single new model, for when the files belong together, like the parts of one print.
   STL, 3MF, STEP, OBJ and glTF files are its plates, in the order you picked them, a photo goes in its gallery, and
@@ -119,7 +119,7 @@ UPLOAD_MAX_MB=2048
 
 A compose file from before this setting doesn't pass it to Thingport, and `docker compose pull` doesn't update the
 compose file. Add it to the `environment:` list of the `thingport` service (of both `backend` and `frontend` on the
-two-container setup), as the current [docker-compose.deploy.yml](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docker-compose.deploy.yml) has it, before
+two-container setup), as the current [docker-compose.deploy.yml](https://github.com/Thingport/Thingport/blob/main/docker-compose.deploy.yml) has it, before
 `docker compose up -d`:
 
 ```yaml

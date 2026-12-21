@@ -16,8 +16,8 @@ part of it, won't work properly until it's fixed. Optional parts can stay unconf
 for.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/40_system_health.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/40_system_health.png" alt="Administration overview with System Health after a full test, each part marked Required, Recommended or Optional and OK" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/40_system_health.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/40_system_health.png" alt="Administration overview with System Health after a full test, each part marked Required, Recommended or Optional and OK" width="100%">
 </picture>
 
 ## What's checked

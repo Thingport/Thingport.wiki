@@ -1,7 +1,7 @@
 <!-- Generated from docs/install/truenas/README.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/install/truenas/icon.png" alt="Thingport" width="96">
+<img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/install/truenas/icon.png" alt="Thingport" width="96">
 </div>
 
 # Running Thingport on TrueNAS SCALE
@@ -15,8 +15,8 @@ which some model sites need. There are two ways to run it on SCALE, depending on
 ## Option A: Custom App via YAML (SCALE 24.10 "Electric Eel" and later)
 
 1. **Apps** -> **Discover Apps** -> **Custom App** -> **Install via YAML**.
-2. Paste in [`docker-compose.yml`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/install/truenas/docker-compose.yml) from this folder.
-3. Copy [`.env.example`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/install/truenas/.env.example) into the app's environment variables editor and
+2. Paste in [`docker-compose.yml`](https://github.com/Thingport/Thingport/blob/main/docs/install/truenas/docker-compose.yml) from this folder.
+3. Copy [`.env.example`](https://github.com/Thingport/Thingport/blob/main/docs/install/truenas/.env.example) into the app's environment variables editor and
    fill in:
    - `APPDATA_PATH` -- a dataset on one of your pools, e.g. `/mnt/tank/apps/thingport`
      (replace `tank` with your actual pool name)
@@ -30,8 +30,8 @@ If your SCALE version's Custom App form doesn't offer YAML upload, use Option B 
 
 1. Create a dataset for the stack, e.g. `/mnt/tank/apps/thingport`, from **Datasets** in
    the UI (or `mkdir -p` it over SSH).
-2. SSH into TrueNAS and copy [`docker-compose.yml`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/install/truenas/docker-compose.yml) and
-   [`.env.example`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/install/truenas/.env.example) into that dataset, renaming the latter to `.env` and
+2. SSH into TrueNAS and copy [`docker-compose.yml`](https://github.com/Thingport/Thingport/blob/main/docs/install/truenas/docker-compose.yml) and
+   [`.env.example`](https://github.com/Thingport/Thingport/blob/main/docs/install/truenas/.env.example) into that dataset, renaming the latter to `.env` and
    filling in the same values listed in Option A above.
 3. From inside the dataset folder, run:
    ```bash

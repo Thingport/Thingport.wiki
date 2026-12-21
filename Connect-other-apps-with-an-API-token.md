@@ -17,8 +17,8 @@ features on, the collections and models other users made public, under the Colle
    it to you again.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/14_profile.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/14_profile.png" alt="The profile page, with the API token row under the email and password, and the cog that opens its permissions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/14_profile.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/14_profile.png" alt="The profile page, with the API token row under the email and password, and the cog that opens its permissions" width="100%">
 </picture>
 
 The token starts with `tp_`. Afterwards your profile shows its last four characters, when it was created and when it

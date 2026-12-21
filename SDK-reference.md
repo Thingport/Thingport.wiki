@@ -7,12 +7,12 @@ same for both; the **At a glance** table says which has what, and a member that 
 runs, and what it may reach, is in the [overview](Build-widgets-and-tools).
 
 > [!NOTE]
-> This reference is generated from the SDK's own types, [`frontend/src/sdk/types.ts`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/frontend/src/sdk/types.ts),
+> This reference is generated from the SDK's own types, [`frontend/src/sdk/types.ts`](https://github.com/Thingport/Thingport/blob/main/frontend/src/sdk/types.ts),
 > by `npm run sdk:sync`, and CI fails when it's out of date. The guides an AI assistant reads over MCP are generated
 > from the same file.
 
 Signatures are written in TypeScript; scripts are plain JavaScript. For an editor that completes `thingport.` and
-checks your calls, put [`thingport.d.ts`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/developers/examples/thingport.d.ts) beside the script and start it with:
+checks your calls, put [`thingport.d.ts`](https://github.com/Thingport/Thingport/blob/main/docs/developers/examples/thingport.d.ts) beside the script and start it with:
 
 ```js
 // @ts-check

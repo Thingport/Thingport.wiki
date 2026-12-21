@@ -24,7 +24,7 @@ instance, follow the Docker Compose instructions in the [README](Home) instead.
 ## 1. Install dependencies
 
 ```bash
-git clone https://github.com/TautvydasDerzinskas/Thingport.git
+git clone https://github.com/Thingport/Thingport.git
 cd Thingport
 
 npm install # root -- installs the husky pre-commit hook
@@ -91,7 +91,7 @@ npm --prefix frontend run dev # vite --host -> http://localhost:5173
 ```
 
 In VS Code, **Run and Debug** starts both as **Backend + Frontend**, with the debugger attached to the backend.
-**Web app in Chrome (debugger)** adds breakpoints in the web app ([`.vscode/launch.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/.vscode/launch.json)).
+**Web app in Chrome (debugger)** adds breakpoints in the web app ([`.vscode/launch.json`](https://github.com/Thingport/Thingport/blob/main/.vscode/launch.json)).
 
 Open <http://localhost:5173>. **The first account you register becomes the admin** -- see
 `backend/src/routes/auth.ts`, which bootstraps the first user as `ADMIN` and everyone after as
@@ -99,7 +99,7 @@ Open <http://localhost:5173>. **The first account you register becomes the admin
 
 ## Tools
 
-Run from the checkout, the backend offers the tools in its own [`tools`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/tools) folder under **Administration →
+Run from the checkout, the backend offers the tools in its own [`tools`](https://github.com/Thingport/Thingport/tree/main/tools) folder under **Administration →
 Tools**, not the repository's on GitHub, and reads them afresh on each visit: change a tool, refresh, and **Update**
 takes the change. The local `docker-compose.yml` mounts the folder for the same. See the [tools guide](Tools)
 for using them, and [tool development](Tool-development) for writing one.
@@ -134,7 +134,7 @@ of the solver has to answer `/v1` itself: a 307 or 308, even just to `/v1/`, fai
 Provider manifests own `solverRoutes`: exact host, anchored path pattern, ordinary query names and any permitted
 query credentials or cookies. The shared solver enforces HTTPS and those declarations; callers cannot request a
 credential bypass. Keep API credentials on API-only routes and regenerate copies with `npm run providers:sync`.
-See [Provider development](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md) for the module contract.
+See [Provider development](https://github.com/Thingport/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md) for the module contract.
 
 ## Running the tests
 
@@ -342,7 +342,7 @@ Windows and Linux binaries cross-compile with `CGO_ENABLED=0`.
 ## System notifications
 
 Announcements for every instance, such as a known bug or a new feature, live in
-[`system-notifications.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/system-notifications.json) at the repo root. Each backend fetches it
+[`system-notifications.json`](https://github.com/Thingport/Thingport/blob/main/system-notifications.json) at the repo root. Each backend fetches it
 from `main` at startup and every 6 hours, and sends each entry once to each user it's meant for, as an
 ordinary notification (the System tab). To post one, add an entry to `entries` and merge it:
 
@@ -353,7 +353,7 @@ ordinary notification (the System tab). To post one, add an entry to `entries` a
       "id": "2026-10-imports-fail-on-printables",
       "title": "Printables imports fail since Oct 10",
       "body": "Printables changed its API. A fix is on the way; update when it lands.",
-      "url": "https://github.com/TautvydasDerzinskas/Thingport/issues/123",
+      "url": "https://github.com/Thingport/Thingport/issues/123",
       "published_at": "2026-10-11T12:00:00Z",
       "audience": "admins",
       "version": "<1.2.0"
@@ -399,7 +399,7 @@ taking the key out clears it.
   `setup: "split"`: every version reads that list, and those from before 1.10.0, all split, ignore `setup`.
 
 An entry past those 90 days is spent: no instance will ever be sent it again. Move it to
-[`system-notifications-archive.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/system-notifications-archive.json), which nothing fetches, rather than
+[`system-notifications-archive.json`](https://github.com/Thingport/Thingport/blob/main/system-notifications-archive.json), which nothing fetches, rather than
 deleting it -- the record of what was announced is worth keeping, and an `id` must never be reused. Until an entry
 is that old, leave it where it is: an instance that has been off for a month still has it coming.
 
@@ -412,9 +412,9 @@ X.Y.Z" entry to `system-notifications.json` for this any more.
 The dialog fetches its content from `main`, so it can be written after the release is out (a dev backend reads
 its own checkout instead, for previews, as described below):
 
-1. [`release-notes/latest-release-notes.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/release-notes/latest-release-notes.json) when its `version` is the
+1. [`release-notes/latest-release-notes.json`](https://github.com/Thingport/Thingport/blob/main/release-notes/latest-release-notes.json) when its `version` is the
    instance's backend version.
-2. Otherwise [`release-notes/archive/`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/release-notes/archive)`<version>.json`, the notes of an earlier release,
+2. Otherwise [`release-notes/archive/`](https://github.com/Thingport/Thingport/tree/main/release-notes/archive)`<version>.json`, the notes of an earlier release,
    for an instance still on it.
 3. Otherwise `backend/CHANGELOG.md` for that version, with the `frontend/CHANGELOG.md` release that went out with
    it. An instance that skipped versions gets every release since the one it ran before, up to five.
@@ -424,7 +424,7 @@ archive's, and opens any of them in place of the ones it opened on, with **Back 
 needs no index: the backend asks for a file by each version in `backend/CHANGELOG.md`, and caches the misses.
 
 To write the notes for a release, first copy the current file into
-[`release-notes/archive/`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/release-notes/archive) under the version it names, so the release it describes isn't
+[`release-notes/archive/`](https://github.com/Thingport/Thingport/tree/main/release-notes/archive) under the version it names, so the release it describes isn't
 lost when the file is overwritten:
 
 ```bash
@@ -448,7 +448,7 @@ version inside it: one that names another is never shown. Then replace the file'
       "description": "Optional detail.",
       "code": "claude mcp add ...",
       "images": [{ "src": "screenshots/1.2.0-accent.webp", "caption": "Optional caption" }],
-      "url": "https://github.com/TautvydasDerzinskas/Thingport/pull/123"
+      "url": "https://github.com/Thingport/Thingport/pull/123"
     }
   ]
 }
@@ -482,7 +482,7 @@ version, whatever `package.json` names, with its pictures. A file that doesn't p
 it would for everyone, and the backend's console says what's wrong with it.
 
 To update without telling anyone, e.g. a hotfix straight after a release, add its version to
-[`release-notes/quiet-releases.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/release-notes/quiet-releases.json) in the same release PR, so it's on `main`
+[`release-notes/quiet-releases.json`](https://github.com/Thingport/Thingport/blob/main/release-notes/quiet-releases.json) in the same release PR, so it's on `main`
 before instances update:
 
 ```json
@@ -508,4 +508,4 @@ which has no earlier release of its line to miss.
 ## Related documents
 
 - [CONTRIBUTING.md](Contributing-to-Thingport) -- branch, commit and pull request workflow
-- [PROVIDER_SETUP.md](Providers) -- what each provider needs, with a setup page per provider under [providers/](https://github.com/TautvydasDerzinskas/Thingport/tree/main/docs/providers/)
+- [PROVIDER_SETUP.md](Providers) -- what each provider needs, with a setup page per provider under [providers/](https://github.com/Thingport/Thingport/tree/main/docs/providers/)

@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/3dexport.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/3dexport.svg" alt="" width="36" height="36" align="absmiddle"> 3DExport
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/3dexport.svg" alt="" width="36" height="36" align="absmiddle"> 3DExport
 
 One of the oldest 3D model marketplaces, at [3dexport.com](https://3dexport.com), open since 2004: game and film
 assets, textures and a large 3D printing catalogue, sold by their designers and some given away free. Its models, its

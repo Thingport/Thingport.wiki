@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/printables.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/printables.svg" alt="" width="36" height="36" align="absmiddle"> Printables
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/printables.svg" alt="" width="36" height="36" align="absmiddle"> Printables
 
 Prusa Research's free model repository, formerly PrusaPrinters. Its public API reads models with no account or key,
 but it hands a model's files to signed-in users only, so imports need your Printables sign-in, which Thingport Grab

@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/thingiverse.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/thingiverse.svg" alt="" width="36" height="36" align="absmiddle"> Thingiverse
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/thingiverse.svg" alt="" width="36" height="36" align="absmiddle"> Thingiverse
 
 One of the oldest and largest libraries of user-made 3D printable designs, most of them openly licensed. Thingport reads
 it through an App Token an admin sets once for the whole instance, or through each user's own Thingiverse account.

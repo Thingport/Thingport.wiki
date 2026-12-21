@@ -14,7 +14,7 @@ way to bring in an organized library from the browser. Your originals stay where
    dialog as [several files](Upload-files-and-ZIPs#upload-several-files-at-once): **Per folder**, **Per file** or **One
    model**, and a line counting what each makes.
 
-   ![Choosing how to import a folder](https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/guides/images/import-as.png)
+   ![Choosing how to import a folder](https://raw.githubusercontent.com/Thingport/Thingport/main/docs/guides/images/import-as.png)
 
 4. Keep the tab open until you see **Uploaded N models**. Models upload one after another, so a big tree takes a while.
 

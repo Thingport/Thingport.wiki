@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/creality-cloud.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/creality-cloud.svg" alt="" width="36" height="36" align="absmiddle"> Creality Cloud
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/creality-cloud.svg" alt="" width="36" height="36" align="absmiddle"> Creality Cloud
 
 Creality's 3D printing platform: a large library of free and premium models, with print profiles for its printers. Its
 details and collections need nothing; its files and your likes go only to a signed-in user.

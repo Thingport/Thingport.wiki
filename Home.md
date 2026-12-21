@@ -3,8 +3,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/.github/assets/thingport-ascii-dark.gif">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/.github/assets/thingport-ascii-light.gif" alt="Thingport" width="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/.github/assets/thingport-ascii-dark.gif">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/.github/assets/thingport-ascii-light.gif" alt="Thingport" width="320">
 </picture>
 
 <h3>Keep every model that matters.</h3>
@@ -18,18 +18,18 @@ A self-hosted library that imports, organises, designs, and never loses your fav
   <a href="https://thingport.net/docs/"><img src="https://img.shields.io/badge/Docs-1e2746" alt="Docs"></a>
   <a href="https://thingport.net/features/"><img src="https://img.shields.io/badge/Features-1e2746" alt="Features"></a>
   <a href="https://thingport.net/blog/"><img src="https://img.shields.io/badge/Blog-1e2746" alt="Blog"></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/chip-divider-dark.svg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/chip-divider-light.svg" width="13" height="20" alt=""></picture>
-  <a href="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/web-pages.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTautvydasDerzinskas%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fweb-pages.json" alt="Website: latest build"></a>
-  <a href="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/frontend-image.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTautvydasDerzinskas%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Ffrontend-image.json" alt="Frontend: latest build"></a>
-  <a href="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/backend-image.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTautvydasDerzinskas%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fbackend-image.json" alt="Backend: latest build"></a>
-  <a href="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/bridge-release.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTautvydasDerzinskas%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fbridge-release.json" alt="Bridge: latest build"></a>
-  <a href="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/extension-release.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTautvydasDerzinskas%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fextension-release.json" alt="Extension: latest build"></a>
-  <a href="https://github.com/TautvydasDerzinskas/Thingport/actions/workflows/regression.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTautvydasDerzinskas%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fregression.json" alt="Regression: latest build"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/chip-divider-dark.svg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/chip-divider-light.svg" width="13" height="20" alt=""></picture>
+  <a href="https://github.com/Thingport/Thingport/actions/workflows/web-pages.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FThingport%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fweb-pages.json" alt="Website: latest build"></a>
+  <a href="https://github.com/Thingport/Thingport/actions/workflows/frontend-image.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FThingport%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Ffrontend-image.json" alt="Frontend: latest build"></a>
+  <a href="https://github.com/Thingport/Thingport/actions/workflows/backend-image.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FThingport%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fbackend-image.json" alt="Backend: latest build"></a>
+  <a href="https://github.com/Thingport/Thingport/actions/workflows/bridge-release.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FThingport%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fbridge-release.json" alt="Bridge: latest build"></a>
+  <a href="https://github.com/Thingport/Thingport/actions/workflows/extension-release.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FThingport%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fextension-release.json" alt="Extension: latest build"></a>
+  <a href="https://github.com/Thingport/Thingport/actions/workflows/regression.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FThingport%2FThingport%2Frefs%2Fheads%2Fci%2Fstatus-badges%2Fregression.json" alt="Regression: latest build"></a>
 </p>
 
 <p>
   <a href="https://demo.thingport.net"><img src="https://img.shields.io/badge/Live_demo-008a00" alt="Live demo"></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/chip-divider-dark.svg"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/chip-divider-light.svg" width="13" height="20" alt=""></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/chip-divider-dark.svg"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/chip-divider-light.svg" width="13" height="20" alt=""></picture>
   Hosted by <a href="https://www.simafri.com/en/managed-vps/" rel="sponsored">Simafri</a> (managed VPS hosting)
 </p>
 
@@ -50,12 +50,12 @@ Your collection stays yours — offline, organised, and ready whenever you need 
 ## Demo
 
 <p align="center">
-  <a href="https://demo.thingport.net"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/live-demo-compact-dark.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/live-demo-compact-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/live-demo-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/live-demo-light.webp" width="810" alt="Live demo: try Thingport in your browser at demo.thingport.net, nothing to install"></picture></a>
+  <a href="https://demo.thingport.net"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/live-demo-compact-dark.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/live-demo-compact-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/live-demo-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/live-demo-light.webp" width="810" alt="Live demo: try Thingport in your browser at demo.thingport.net, nothing to install"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=runIMF5ncWw"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/demo-video-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/demo-video-light.webp" width="400" alt="Watch the demo video on YouTube"></picture></a>
-  <a href="https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/SCREENSHOTS.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/screenshots-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/screenshots-light.webp" width="400" alt="Screenshots of the app, page by page, in light and dark"></picture></a>
+  <a href="https://www.youtube.com/watch?v=runIMF5ncWw"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/demo-video-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/demo-video-light.webp" width="400" alt="Watch the demo video on YouTube"></picture></a>
+  <a href="https://github.com/Thingport/Thingport/blob/main/docs/SCREENSHOTS.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/screenshots-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/screenshots-light.webp" width="400" alt="Screenshots of the app, page by page, in light and dark"></picture></a>
 </p>
 
 ## Installation
@@ -75,18 +75,18 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 - **[Tools](Tools) and [OpenSCAD](Everything-to-print-it#models-you-can-generate-again)**: planners, generators and calculators, a print queue and filament shelf the household shares, notes and a 3D printing wiki, and models that come with an OpenSCAD script, customized in the library
 - **[Share it](Multi-user)**: with your household, or with [other Thingport instances](Connected-instances) you connect to, chat rooms included
 
-**[More features…](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/FEATURES.md)**
+**[More features…](https://github.com/Thingport/Thingport/blob/main/docs/FEATURES.md)**
 
 ## Companion Apps
 
 <p align="center">
-  <a href="Thingport-Bridge"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/bridge-compact-dark.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/bridge-compact-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/bridge-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/bridge-light.webp" width="810" alt="Thingport Bridge: makes Open in slicer work from a self-hosted instance, for Bambu Studio, PrusaSlicer, Cura and Anycubic Slicer Next"></picture></a>
+  <a href="Thingport-Bridge"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/bridge-compact-dark.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/bridge-compact-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/bridge-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/bridge-light.webp" width="810" alt="Thingport Bridge: makes Open in slicer work from a self-hosted instance, for Bambu Studio, PrusaSlicer, Cura and Anycubic Slicer Next"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/nmblahmglpbplmfcggghdgohohlaeiee"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/grab-chrome-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/grab-chrome-light.webp" width="263" alt="Thingport Grab for Chrome, on the Chrome Web Store"></picture></a>
-  <a href="https://addons.mozilla.org/firefox/addon/thingport-grab/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/grab-firefox-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/grab-firefox-light.webp" width="263" alt="Thingport Grab for Firefox, on Firefox Add-ons"></picture></a>
-  <a href="https://microsoftedge.microsoft.com/addons/detail/kahfidpmojfocohinlmglnfoaimocbol"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/grab-edge-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/grab-edge-light.webp" width="263" alt="Thingport Grab for Edge, on Microsoft Edge Add-ons"></picture></a>
+  <a href="https://chromewebstore.google.com/detail/nmblahmglpbplmfcggghdgohohlaeiee"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/grab-chrome-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/grab-chrome-light.webp" width="263" alt="Thingport Grab for Chrome, on the Chrome Web Store"></picture></a>
+  <a href="https://addons.mozilla.org/firefox/addon/thingport-grab/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/grab-firefox-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/grab-firefox-light.webp" width="263" alt="Thingport Grab for Firefox, on Firefox Add-ons"></picture></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/kahfidpmojfocohinlmglnfoaimocbol"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/grab-edge-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/grab-edge-light.webp" width="263" alt="Thingport Grab for Edge, on Microsoft Edge Add-ons"></picture></a>
 </p>
 
 <p align="center"><a href="Thingport-Grab-browser-extension">Find out more about Thingport Grab…</a></p>
@@ -94,8 +94,8 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 ## Guides
 
 <p align="center">
-  <a href="Providers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/provider-setup-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/provider-setup-light.webp" width="400" alt="Provider setup: what each of the 25 sites needs, side by side"></picture></a>
-  <a href="Connected-instances"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/connected-instances-dark.webp"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/readme/connected-instances-light.webp" width="400" alt="Connect with other Thingport instances"></picture></a>
+  <a href="Providers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/provider-setup-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/provider-setup-light.webp" width="400" alt="Provider setup: what each of the 25 sites needs, side by side"></picture></a>
+  <a href="Connected-instances"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/connected-instances-dark.webp"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/readme/connected-instances-light.webp" width="400" alt="Connect with other Thingport instances"></picture></a>
 </p>
 
 ## Contributing
@@ -103,7 +103,7 @@ See **[Installation](Installation)** for Docker Compose, and the sidebar for Unr
 Bug reports and pull requests are welcome. See [CONTRIBUTING.md](Contributing-to-Thingport) for the branch,
 commit and pull request workflow, and [docs/DEVELOPMENT.md](Development-setup) for how to run
 Thingport locally with hot reload. Adding a model site is in
-[docs/PROVIDER_DEVELOPMENT.md](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md), and writing a tool for the Tools page in
+[docs/PROVIDER_DEVELOPMENT.md](https://github.com/Thingport/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md), and writing a tool for the Tools page in
 [docs/TOOL_DEVELOPMENT.md](Tool-development).
 
 ### Honourable contributors
@@ -113,14 +113,14 @@ Thingport locally with hot reload. Adding a model site is in
     <td align="center" width="140">
       <a href="https://github.com/Ruivalim"><img src="https://avatars.githubusercontent.com/u/15039284?v=4&s=160" width="80" height="80" alt="Rui Valim"></a><br>
       <sub><b>Ruivalim</b></sub><br>
-      <a href="https://github.com/Ruivalim"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/icons/github.svg" width="16" height="16" alt="GitHub"></a>&nbsp;
-      <a href="https://ruivalim.com.br"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/icons/website.svg" width="16" height="16" alt="Website"></a>&nbsp;
-      <a href="https://www.linkedin.com/in/rui-valim/"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/icons/linkedin.svg" width="16" height="16" alt="LinkedIn"></a>
+      <a href="https://github.com/Ruivalim"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/icons/github.svg" width="16" height="16" alt="GitHub"></a>&nbsp;
+      <a href="https://ruivalim.com.br"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/icons/website.svg" width="16" height="16" alt="Website"></a>&nbsp;
+      <a href="https://www.linkedin.com/in/rui-valim/"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/icons/linkedin.svg" width="16" height="16" alt="LinkedIn"></a>
     </td>
     <td align="center" width="140">
       <a href="https://github.com/kreativmonkey"><img src="https://avatars.githubusercontent.com/u/8607439?v=4&s=160" width="80" height="80" alt="Sebastian"></a><br>
       <sub><b>kreativmonkey</b></sub><br>
-      <a href="https://github.com/kreativmonkey"><img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/icons/github.svg" width="16" height="16" alt="GitHub"></a>
+      <a href="https://github.com/kreativmonkey"><img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/icons/github.svg" width="16" height="16" alt="GitHub"></a>
     </td>
   </tr>
 </table>
@@ -135,5 +135,5 @@ If Thingport is useful to you, consider supporting its development:
 ## License
 
 Thingport is free software: you can redistribute it and/or modify it under the terms of the
-[GNU Affero General Public License, version 3](https://github.com/TautvydasDerzinskas/Thingport/blob/main/LICENSE) (AGPL-3.0-only), as published by the Free
+[GNU Affero General Public License, version 3](https://github.com/Thingport/Thingport/blob/main/LICENSE) (AGPL-3.0-only), as published by the Free
 Software Foundation.

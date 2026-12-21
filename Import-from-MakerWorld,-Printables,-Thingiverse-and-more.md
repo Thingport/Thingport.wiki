@@ -43,8 +43,8 @@ Fab365, 3DExport, QIDI Maker, VoxelShare, YouMagine and Redpah.
 ## What comes with a model
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/50_model_print_profiles.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/50_model_print_profiles.png" alt="A model's print profiles as picture tiles, the picked one with its print time, filament, plates, printer and settings" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/50_model_print_profiles.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/50_model_print_profiles.png" alt="A model's print profiles as picture tiles, the picked one with its print time, filament, plates, printer and settings" width="100%">
 </picture>
 
 - Its model files, or on MakerWorld, Snapmaker Space, MakerOnline, Creality Cloud, NexPrint, eufyMake, QIDI Maker and VoxelShare its
@@ -180,7 +180,7 @@ Grab's **Import** button and [MCP](Connect-an-AI-assistant-with-MCP) imports sta
 it doesn't wait for them. A single model brought in that way isn't listed in the queue. Longer ones from Grab, such as a
 collection on most sites, show under **Importing**, and can't start while one of your imports is running, a synced
 collection included. API clients start at once too, unless they
-[ask for the line](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md#what-never-changes).
+[ask for the line](https://github.com/Thingport/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md#what-never-changes).
 
 [Synced collections](Synced-collections#how-it-works) run in a lane of their own, beside the line too.
 

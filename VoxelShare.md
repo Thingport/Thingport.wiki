@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/voxelshare.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/voxelshare.svg" alt="" width="36" height="36" align="absmiddle"> VoxelShare
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/voxelshare.svg" alt="" width="36" height="36" align="absmiddle"> VoxelShare
 
 Flashforge's model community, at [www.voxelshare.com](https://www.voxelshare.com), for its Adventurer and Creator
 printers, and at [www.voxelshare.cn](https://www.voxelshare.cn) in China. Many of its models come with print profiles

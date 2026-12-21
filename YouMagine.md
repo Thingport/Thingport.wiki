@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/youmagine.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/youmagine.svg" alt="" width="36" height="36" align="absmiddle"> YouMagine
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/youmagine.svg" alt="" width="36" height="36" align="absmiddle"> YouMagine
 
 A 3D printing community at [youmagine.com](https://youmagine.com), started by Ultimaker in 2013 and now a MyMiniFactory
 company focused on RC: printable car, truck, boat and plane parts and whole kits, sold by their designers or given away

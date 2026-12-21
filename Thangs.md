@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/thangs.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/thangs.svg" alt="" width="36" height="36" align="absmiddle"> Thangs
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/thangs.svg" alt="" width="36" height="36" align="absmiddle"> Thangs
 
 A 3D model search engine by Physna that finds models by their shape as well as their name, with a marketplace and
 designer memberships. Its details, anyone's likes and public collections need nothing; its files go only to a signed-in

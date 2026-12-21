@@ -5,7 +5,7 @@
 How a tool (a small app that opens in a window from the **Tools** page) is built, what the format allows, and the steps
 to get one into the repository. How people install and use them is in the [tools guide](Tools), what a tool's script
 gets is in the [SDK reference](SDK-reference), and what reviewers look for is in the
-[tools README](https://github.com/TautvydasDerzinskas/Thingport/blob/main/tools/README.md). [Your first tool](Your-first-tool) builds one step by step.
+[tools README](https://github.com/Thingport/Thingport/blob/main/tools/README.md). [Your first tool](Your-first-tool) builds one step by step.
 
 A tool is plain web code: an ES module, optional markup and styles, and a JSON file saying what it is. It runs in its
 user's page with their access to Thingport, so nothing about it is compiled, bundled by us, or fetched at run time —
@@ -15,7 +15,7 @@ what the review reads is what runs.
 
 |                  | A user's own                              | One from the repository                                     |
 | ---------------- | ----------------------------------------- | ----------------------------------------------------------- |
-| Made in          | The editor on the Tools page, or over MCP | A folder under [`tools/`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/tools), merged by pull request |
+| Made in          | The editor on the Tools page, or over MCP | A folder under [`tools/`](https://github.com/Thingport/Thingport/tree/main/tools), merged by pull request |
 | Who sees it      | Only its author                           | Everyone an admin lets use tools, once installed            |
 | Reviewed         | No                                        | Yes, before it's merged                                     |
 | May bring models | No                                        | Yes, in a collection of its own                             |
@@ -37,7 +37,7 @@ parts into a folder. This document is about that folder; the editor is covered i
 | `source/`              | Optional: what `tool.js` was built from, when it's built rather than written as one file |
 
 The folder's name is its slug (lowercase letters, digits and dashes), and it only exists for Thingport once it's listed
-in [`tools/index.json`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/tools/index.json).
+in [`tools/index.json`](https://github.com/Thingport/Thingport/blob/main/tools/index.json).
 
 ### The metadata
 
@@ -265,19 +265,19 @@ cd backend && npx tsx scripts/validateTools.ts # what CI runs: metadata, script,
 ```
 
 It checks the folder the way Thingport reads it when an admin installs the tool, for every tool in `index.json`, and
-[`.github/workflows/tools.yml`](https://github.com/TautvydasDerzinskas/Thingport/blob/main/.github/workflows/tools.yml) runs the same thing on every pull request that touches
+[`.github/workflows/tools.yml`](https://github.com/Thingport/Thingport/blob/main/.github/workflows/tools.yml) runs the same thing on every pull request that touches
 `tools/`. A tool built from `source/` builds and tests itself with plain Node — see the QR code generator's
 `source/build.mjs` and `source/test_qr.mjs` for the pattern.
 
 ## Adding one to the repository
 
-1. Open an issue first if it's substantial, as with [providers](https://github.com/TautvydasDerzinskas/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md): it saves writing a tool that
+1. Open an issue first if it's substantial, as with [providers](https://github.com/Thingport/Thingport/blob/main/docs/PROVIDER_DEVELOPMENT.md): it saves writing a tool that
    doesn't fit.
 2. Make the folder under `tools/`, and add its slug to `tools/index.json`.
 3. Write the `README.md`: what it does, every host it reaches and why, and where any models come from, with their
    licences.
 4. Run the validator, and check it in both themes and in English at least.
-5. Open the pull request. A maintainer reads the script — see the [tools README](https://github.com/TautvydasDerzinskas/Thingport/blob/main/tools/README.md) for what that
+5. Open the pull request. A maintainer reads the script — see the [tools README](https://github.com/Thingport/Thingport/blob/main/tools/README.md) for what that
    looks for.
 
 After it's merged, raise `version` with every change. In **Administration → Tools**, an installed tool's tile carries a

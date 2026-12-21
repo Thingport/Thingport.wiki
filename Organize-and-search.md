@@ -38,8 +38,8 @@ A badge on the button counts the filters in use. Filters are kept in the page's 
 bookmarked. What's kept is the sites you hid, so models from a site new to your library still show.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/34_models_filters.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/34_models_filters.png" alt="The models list with its filters open: the Generative models switch, and a chip per site with how many models came from it" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/34_models_filters.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/34_models_filters.png" alt="The models list with its filters open: the Generative models switch, and a chip per site with how many models came from it" width="100%">
 </picture>
 
 ## Collections and tags
@@ -71,8 +71,8 @@ all at once, and act on them together.
 - **Collections and tags:** bookmark, delete or merge them.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/10_collections_merge.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/10_collections_merge.png" alt="Merging three collections: the kept one, the ones deleted, and what the merged collection will hold" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/10_collections_merge.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/10_collections_merge.png" alt="Merging three collections: the kept one, the ones deleted, and what the merged collection will hold" width="100%">
 </picture>
 
 A **merge** moves every model into one collection or tag you pick, and deletes the others. Nothing is merged until

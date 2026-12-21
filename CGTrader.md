@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/cgtrader.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/cgtrader.svg" alt="" width="36" height="36" align="absmiddle"> CGTrader
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/cgtrader.svg" alt="" width="36" height="36" align="absmiddle"> CGTrader
 
 A marketplace of over three million 3D models at [cgtrader.com](https://www.cgtrader.com), founded in Vilnius in
 2011: game and film assets, renders, and a large 3D printing catalogue, sold by their designers and many of them free.

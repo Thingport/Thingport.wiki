@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/makerworld.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/makerworld.svg" alt="" width="36" height="36" align="absmiddle"> MakerWorld
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/makerworld.svg" alt="" width="36" height="36" align="absmiddle"> MakerWorld
 
 Bambu Lab's platform for sharing 3D printable models, many with tuned print profiles, open to any printer. Thingport
 imports a model with its print profiles, imports collections, and keeps them in sync.

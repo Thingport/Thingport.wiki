@@ -3,8 +3,8 @@
 # Publishing
 
 A widget or a tool you make is yours alone. To offer one to every Thingport instance, it goes into the
-[Thingport repository](https://github.com/TautvydasDerzinskas/Thingport) by pull request, as a folder in the same
-layout as the [examples](https://github.com/TautvydasDerzinskas/Thingport/tree/main/docs/developers/examples): the metadata, the script, the HTML, a labels file per language, a README and a
+[Thingport repository](https://github.com/Thingport/Thingport) by pull request, as a folder in the same
+layout as the [examples](https://github.com/Thingport/Thingport/tree/main/docs/developers/examples): the metadata, the script, the HTML, a labels file per language, a README and a
 few screenshots. A maintainer reads the code before merging it, because it will run in other people's Thingport
 instances with their access.
 
@@ -12,8 +12,8 @@ The steps and what reviewers look for are kept in one place each:
 
 | Sharing a        | Steps                                                                                  | What reviewers look for                                                               |
 | ---------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Dashboard widget | [Publishing to the community](Custom-dashboard-widgets#publishing-to-the-community) | [Community widgets README](https://github.com/TautvydasDerzinskas/Thingport/blob/main/community-widgets/README.md#what-reviewers-look-for) |
-| Tool             | [Tool development](Tool-development)                                             | [Tools README](https://github.com/TautvydasDerzinskas/Thingport/blob/main/tools/README.md#what-reviewers-look-for)                         |
+| Dashboard widget | [Publishing to the community](Custom-dashboard-widgets#publishing-to-the-community) | [Community widgets README](https://github.com/Thingport/Thingport/blob/main/community-widgets/README.md#what-reviewers-look-for) |
+| Tool             | [Tool development](Tool-development)                                             | [Tools README](https://github.com/Thingport/Thingport/blob/main/tools/README.md#what-reviewers-look-for)                         |
 
 In short, for either:
 

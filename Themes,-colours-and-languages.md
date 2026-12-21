@@ -5,8 +5,8 @@
 Make Thingport look the way you like, under **Configuration → Appearance**, from the user menu.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/15_profile_configuration.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/15_profile_configuration.png" alt="Configuration, Appearance section, with language, theme, accent colour, render colour and model cards" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/15_profile_configuration.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/15_profile_configuration.png" alt="Configuration, Appearance section, with language, theme, accent colour, render colour and model cards" width="100%">
 </picture>
 
 - **Language:** English, Deutsch, Español, Français, Lietuvių, Русский, Українська, Беларуская and 简体中文, and any language someone

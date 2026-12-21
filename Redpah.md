@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/redpah.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/redpah.svg" alt="" width="36" height="36" align="absmiddle"> Redpah
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/redpah.svg" alt="" width="36" height="36" align="absmiddle"> Redpah
 
 A 3D print file marketplace at [redpah.com](https://redpah.com), the one with the big red elephant, open since 2014:
 designers sell their files there or give them away, from jewelry and art to household fixes and toys. Its free models

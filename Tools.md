@@ -8,8 +8,8 @@ like a [custom dashboard widget](Custom-dashboard-widgets), and it works with yo
 collections, find models, read their files, and save the models it makes.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/31_tools.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/31_tools.png" alt="The Tools page, with the tools on shelves: Generators, Planners, Calculators and Files" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/31_tools.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/31_tools.png" alt="The Tools page, with the tools on shelves: Generators, Planners, Calculators and Files" width="100%">
 </picture>
 
 Open **Tools** in the sidebar. Double-click a tool to open it, or press <kbd>Enter</kbd> on it; right-click it, or press
@@ -100,7 +100,7 @@ or **Failed**, or put your queued cards in order. The model's page shows who has
 on everyone's copy of it. **Shared with everyone** picks whom your prints reach. Pick **See and print them** there to
 let someone print your requests: they get **Print it** on your waiting cards, your models open to them while they wait
 or print, and you get a notification when they mark one printed or failed. More in its
-[README](https://github.com/TautvydasDerzinskas/Thingport/blob/main/tools/print-queue/README.md).
+[README](https://github.com/Thingport/Thingport/blob/main/tools/print-queue/README.md).
 
 ### Filament shelf
 
@@ -108,7 +108,7 @@ Everyone's spools on one shelf, with their brand, colour, owner and how much is 
 brand or colour. On a model's page, the **Filaments** tab lists the filaments its print profile or 3MF needs, with the
 spool each person has that matches by material and colour, and a ring on the model's picture fills as the household's
 spools cover it. **Edit** there changes a model's filaments for everyone, and **Reset to profile** goes back. More in
-its [README](https://github.com/TautvydasDerzinskas/Thingport/blob/main/tools/filament-shelf/README.md).
+its [README](https://github.com/Thingport/Thingport/blob/main/tools/filament-shelf/README.md).
 
 ### 3D Printing Wiki
 
@@ -117,7 +117,7 @@ way to confirm it worked; a guide to the slicer settings worth changing first, w
 OrcaSlicer, PrusaSlicer and Cura; drying times for filaments; printer makers' histories; and a glossary, all
 searchable. Its quiz draws 30 questions from 144: **Practice** explains each answer as you go, and passing the
 **Exam** earns the **FDM Fundamentals** badge when [achievements](Profile-and-activity#achievements) are
-on. More in its [README](https://github.com/TautvydasDerzinskas/Thingport/blob/main/tools/3d-printing-wiki/README.md).
+on. More in its [README](https://github.com/Thingport/Thingport/blob/main/tools/3d-printing-wiki/README.md).
 
 ### Notes
 
@@ -138,8 +138,8 @@ The Notes window shows your own notes as sticky notes, to filter by model title 
 to open it; its **⋮** menu, or a right-click, also deletes the note.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/32_tool_window.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/32_tool_window.png" alt="The QR code generator in its window: what the code says on the left, the printable tile on the right" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/32_tool_window.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/32_tool_window.png" alt="The QR code generator in its window: what the code says on the left, the printable tile on the right" width="100%">
 </picture>
 
 ## For admins
@@ -147,14 +147,14 @@ to open it; its **⋮** menu, or a right-click, also deletes the note.
 **Administration → Tools** has three parts.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/30_admin_tools.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/30_admin_tools.png" alt="Administration, Tools page: who sees tools, users' own tools switched on, and the thirteen repository tools installed, Filament shelf and Notes paused" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/30_admin_tools.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/30_admin_tools.png" alt="Administration, Tools page: who sees tools, users' own tools switched on, and the thirteen repository tools installed, Filament shelf and Notes paused" width="100%">
 </picture>
 
 - **Who sees tools**: admins only, everyone, or admins and the users you pick; a new Thingport starts on everyone. Only
   they see **Tools** in the sidebar and get the models tools bring. **Users' own tools** lets them also make their own,
   in the editor below; it's off at first.
-- **From the repository**: the tools in the Thingport repository's [`tools`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/tools) folder, none of them installed
+- **From the repository**: the tools in the Thingport repository's [`tools`](https://github.com/Thingport/Thingport/tree/main/tools) folder, none of them installed
   until you install it. Double-click one, or press <kbd>Enter</kbd> on it, for its details: what it does, how many
   models it brings, and screenshots to look through first (click one to see them large, and the arrow keys move between
   them). **Install** there makes it available to everyone who sees tools. Under each installed tool, a blue **Update**
@@ -334,14 +334,14 @@ tool after that.
 
 What each one hands over is in [the SDK reference](SDK-reference#libraryname). OpenSCAD renders in a
 worker and entirely in the browser: the script, the parameters and the result go nowhere until the tool saves them. The
-libraries a script may include are in [`frontend/src/assets/scadLibraries`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/frontend/src/assets/scadLibraries).
+libraries a script may include are in [`frontend/src/assets/scadLibraries`](https://github.com/Thingport/Thingport/tree/main/frontend/src/assets/scadLibraries).
 The fonts are all static faces, under the Open Font License, listed in
-[`frontend/src/assets/toolFonts`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/frontend/src/assets/toolFonts): a variable font's letters come back collapsed,
+[`frontend/src/assets/toolFonts`](https://github.com/Thingport/Thingport/tree/main/frontend/src/assets/toolFonts): a variable font's letters come back collapsed,
 as the parser doesn't apply its deltas.
 
 ## Sharing a tool
 
-A tool in the repository is a folder under [`tools/`](https://github.com/TautvydasDerzinskas/Thingport/tree/main/tools), listed in its `index.json`.
+A tool in the repository is a folder under [`tools/`](https://github.com/Thingport/Thingport/tree/main/tools), listed in its `index.json`.
 [Tool development](Tool-development) covers all of it — the fields and their limits, the models, the
 screenshots and the checks — and this is the shape of it:
 
@@ -378,7 +378,7 @@ screenshots and the checks — and this is the shape of it:
 - `README.md`: what it does, what it reaches, and where its models come from.
 
 Open a pull request; a check validates the folder (`npx tsx scripts/validateTools.ts` in `backend/` runs it locally), and
-a maintainer reads the code. The [tools README](https://github.com/TautvydasDerzinskas/Thingport/blob/main/tools/README.md) lists what reviewers look for.
+a maintainer reads the code. The [tools README](https://github.com/Thingport/Thingport/blob/main/tools/README.md) lists what reviewers look for.
 
 ### Where the tools come from
 

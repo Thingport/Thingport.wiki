@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/qidimaker.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/qidimaker.svg" alt="" width="36" height="36" align="absmiddle"> QIDI Maker
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/qidimaker.svg" alt="" width="36" height="36" align="absmiddle"> QIDI Maker
 
 QIDI Tech's model community, at [www.qidimaker.com](https://www.qidimaker.com), for its X-Plus, X-Max and Q printers.
 Most of its models come with print profiles, QIDI Studio projects made by their designers or by anyone else. Its models,

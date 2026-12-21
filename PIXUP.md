@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/pixup3d.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/pixup3d.svg" alt="" width="36" height="36" align="absmiddle"> PIXUP
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/pixup3d.svg" alt="" width="36" height="36" align="absmiddle"> PIXUP
 
 Phrozen's 3D model marketplace, at [pixup3d.com](https://pixup3d.com): figures, busts and tabletop miniatures from
 independent designers, many of them pre-supported for resin printing, some free and most for sale. Its models, and

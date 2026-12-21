@@ -1,6 +1,6 @@
 <!-- Generated from docs/providers/cults3d.md by .github/wiki/build.mjs. Edit that file, not the wiki. -->
 
-# <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/docs/assets/providers/cults3d.svg" alt="" width="36" height="36" align="absmiddle"> Cults3D
+# <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/docs/assets/providers/cults3d.svg" alt="" width="36" height="36" align="absmiddle"> Cults3D
 
 A French marketplace for free and paid 3D printable designs, founded in 2014. Thingport reads it with your own API key,
 and downloads files with your browser's sign-in.

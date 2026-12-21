@@ -38,8 +38,8 @@ Studio keeps the layout, sizes and window places included, in this browser. Out 
 ### Plates, colors, and export
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/60_studio_plates.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/60_studio_plates.png" alt="Studio with a 3MF opened in it: a penguin's parts in their colours on one plate, its connectors on another" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/60_studio_plates.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/60_studio_plates.png" alt="Studio with a 3MF opened in it: a penguin's parts in their colours on one plate, its connectors on another" width="100%">
 </picture>
 
 The **Profiles** panel lists each plate with its objects nested underneath, under the print profile it belongs to.
@@ -257,8 +257,8 @@ model's page. An assistant can save it too when you ask.
 ### Print profile
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/dark/61_studio_print_profile.png">
-  <img src="https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/light/61_studio_print_profile.png" alt="Studio's Print panel: the Toy preset for Bambu Studio and a Bambu Lab P1S, with its settings by section" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/dark/61_studio_print_profile.png">
+  <img src="https://raw.githubusercontent.com/Thingport/Thingport/main/frontend/src/assets/screenshots/light/61_studio_print_profile.png" alt="Studio's Print panel: the Toy preset for Bambu Studio and a Bambu Lab P1S, with its settings by section" width="100%">
 </picture>
 
 The **Print** panel (the 3D printer icon on the rail, while editing) sets the design's print profile. **Choose a preset** offers
